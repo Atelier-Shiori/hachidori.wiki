@@ -1,0 +1,17 @@
+Hachidori is an Open Source Hummingbird.me Scrobbler for OS X
+
+# Features
+Automatic and Ondemand Scrobbling of currently playing Anime
+Crunchyroll and Daisuki Support (more coming soon) when Safari or Chrome is used (Alpha 2)
+Mplayer, mpv, VLC and Quicktime Support
+Share Services Support (Twitter, Facebook, Messages, etc) for sharing your thoughts on a show you just updated to social networks
+Scrobble History
+Status Updating of last updated show (show status, rating and notes can be edited) (Alpha 2)
+Basic Show Information on the show the Scrobbler last updated
+
+# Future Features
+Global Shortcut for Ondemand Scrobbling and Showing the Status Window
+Fuzzy Searching for searching titles in Recognition Engine
+Update Correction and Detection Exception List (for titles that are troublesome to detect or recognized incorrectly) - Exception list will be exportable and sharable
+Basic List Management
+
