@@ -25,5 +25,7 @@ Hachidori is an Open Source Hummingbird.me Scrobbler for OS X
 
 * Update Correction and Detection Exception List (for titles that are troublesome to detect or recognized incorrectly) - Exception list will be exportable and sharable
 
+* Bookmarket Support to update streaming Anime from browsers not supported by Apple Scripting Bridge (Firefox, Opera)
+
 * Basic List Management
 
