@@ -17,6 +17,8 @@ Hachidori is an Open Source Hummingbird.me Scrobbler for OS X
 
 * Global Shortcut for Ondemand Scrobbling (Keystroke: cmd+shift+u) (Alpha 2)
 
+* Privacy Support (Alpha 2)
+
 # Future Features
 
 * Fuzzy Searching for improved recognition of titles when finding a title's ID
