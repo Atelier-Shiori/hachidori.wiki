@@ -30,3 +30,5 @@ This project is [no way associated](https://forums.hummingbird.me/t/hachidori-my
 * Bookmarket Support to update streaming Anime from browsers not supported by Apple Scripting Bridge (Firefox, Opera)
 
 * Basic List Management
+
+* Localization Support
