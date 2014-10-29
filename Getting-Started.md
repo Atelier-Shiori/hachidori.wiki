@@ -1,8 +1,8 @@
 You have downloaded Hachidori and you don't know what to do. Here are some simple steps to get it working.
 
 # 1. Set your User name and Password
-You should see a notification stating that you should save your account information first. To do this, click the Fox icon on the Menu bar, Click Preferences and then click Login. Then type your Hachidori Username and Password and then click Save Login.
-![](http://skitch.chikorita157.com/step1.jpg)
+You should see a notification stating that you should save your account information first. To do this, click the Hummingbird icon on the Menu bar, Click Preferences and then click Login. Then type your Hachidori Username and Password and then click Save Login.
+![](http://skitch.chikorita157.com/howtologin.jpg)
 
 Note: Passwords are not stored by the program since tokens are used. Do not share this token with other people. 
 
