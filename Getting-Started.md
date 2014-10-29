@@ -13,6 +13,8 @@ If you want to just update your list now while watching a show, just click the "
 
 Hint: You can have scrobbling start automatically by enabling the "Start Scrobbling at Startup" option in General Preferences.
 
+Players and Streaming Sites supported by Hachidori are MPlayer (Mplayer OS X Extended, Mplayer, MplayerX), mpv, VLC, Quicktime Player, Crunchyroll and Daisuki. Streaming detection only works in Safari and Google Chrome.
+
 # Other Things
 Once the program detects a title, you can edit the status such as watch status, rating, notes and privacy settings for that title by clicking the Edit Status button (or the icon with a piece of paper and a pencil) or clicking the Hachidori Menu Icon > Last Scrobbled Title > Update Status. Also, you can view the history of what Anime the program scrobbled in the past by clicking the stopwatch icon or "View History" toolbar icon. 
 
