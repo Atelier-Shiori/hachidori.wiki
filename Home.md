@@ -23,9 +23,9 @@ This project is [no way associated](https://forums.hummingbird.me/t/hachidori-my
 
 # Future Features
 
-* Fuzzy Searching for improved recognition of titles when finding a title's ID
-
 * Update Correction and Detection Exception List (for titles that are troublesome to detect or recognized incorrectly) - Exception list will be exportable and sharable
+
+* Better Recognition Algorithm 
 
 * Bookmarket Support to update streaming Anime from browsers not supported by Apple Scripting Bridge (Firefox, Opera)
 
