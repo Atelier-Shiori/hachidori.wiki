@@ -1,4 +1,6 @@
-Hachidori is an Open Source Hummingbird.me Scrobbler for OS X
+Hachidori is an Open Source Hummingbird.me Scrobbler for OS X.
+
+This project is [no way associated](https://forums.hummingbird.me/t/hachidori-my-hummingbird-me-app/1775) with a vaporware Hummingbird Client by the same name.
 
 # Features
 * Automatic and Ondemand Scrobbling of currently playing Anime
@@ -28,4 +30,3 @@ Hachidori is an Open Source Hummingbird.me Scrobbler for OS X
 * Bookmarket Support to update streaming Anime from browsers not supported by Apple Scripting Bridge (Firefox, Opera)
 
 * Basic List Management
-
