@@ -7,6 +7,9 @@ Menus are actually easier to use. The goal is to follow the KISS principle or "K
 # What Players and Streaming Sites does Hachidori Support?
 Mplayer, MPV, VLC, Quictime. Streaming Sites like Crunchyroll and Daisuki is currently supported and more is on the way, hopefully.
 
+# Will you add MyAnimeList syncing?
+No, Hachidori is a scrobble made specifically for Hummingbird.me and not for any other service. However, if you want a program to update your MyAnimeList automatically, use [MAL Updater OS X](http://malclientdev.chikorita157.com), which I also created.
+
 # Why Hachidori detects the title incorrectly sometimes?
 It's the drawback of automatic detection since the program needs to search in order to get the ID associated with the detected title. Simply put, there is no silver bullet since various fansub groups title the videos slightly differently. However, I'm continuously improving it and also will be adding correction and exception (allow users to specify the right title manually) list capabilities soon.
 
