@@ -1,11 +1,11 @@
 # Why make Hachidori if HAPU exists?
-HAPU is not open source software and for the fact that it crashed when I tried launching it on my Macbook Pro shows that an alternative needs to be made. Since my work on MAL Updater OS X works (It detects the titles correctly most of the time), I decide to port it over to Hummingbird and it took only a few hours.
+HAPU is not open source software and for the fact that it crashed when I tried launching it on my Macbook Pro shows that an alternative needs to be made. Since my work on MAL Updater OS X is functional (It detects the titles correctly most of the time), I decided to port it over to Hummingbird and it took only a few hours.
 
 # Why the program is menu driven than showing a popup view like HAPU?
 Menus are actually easier to use. The goal is to follow the KISS principle or "Keep it Simple Stupid." I don't intend to make the program flashy, but make it functional and simple enough so an average user can set it up and use it without problems.
 
 # What Players and Streaming Sites does Hachidori Support?
-Mplayer, MPV, VLC, Quictime. Streaming Sites like Crunchyroll and Daisuki is currently supported and more is on the way, hopefully.
+Mplayer, MPV, VLC, Quicktime Player. Streaming Sites like Crunchyroll and Daisuki is currently supported and more is on the way, hopefully.
 
 # Will you add MyAnimeList syncing?
 No, Hachidori is a scrobbler made specifically for Hummingbird.me and not for any other service. However, if you want a program to update your MyAnimeList automatically, use [MAL Updater OS X](http://malclientdev.chikorita157.com), which I also created.
