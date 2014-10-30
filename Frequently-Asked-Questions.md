@@ -2,9 +2,9 @@
 HAPU is not open source software and for the fact that it crashed when I tried launching it on my Macbook Pro shows that an alternative needs to be made. Since my work on MAL Updater OS X works (It detects the titles correctly most of the time), I decide to port it over to Hummingbird and it only took a few hours.
 
 # Why the program is menu driven than showing a popup view like HAPU?
-Menus are actually easier to use. The goal is to follow the KISS principle or "Keep it Simple Stupid." I don't intend to make the program flashy, but make it functional and simple enough so that an average user can set it up and use it. 
+Menus are actually easier to use. The goal is to follow the KISS principle or "Keep it Simple Stupid." I don't intend to make the program flashy, but make it functional and simple enough so an average user can set it up and use it without problems.
 
-# What Players and Streaming Sites does Hachidori Support
+# What Players and Streaming Sites does Hachidori Support?
 Mplayer, MPV, VLC, Quictime. Streaming Sites like Crunchyroll and Daisuki is currently supported and more is on the way, hopefully.
 
 # Why Hachidori detects the title incorrectly sometimes?
