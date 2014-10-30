@@ -1,0 +1,14 @@
+# Why make Hachidori if HAPU exists?
+HAPU is not open source software and for the fact that it crashed when I tried launching it on my Macbook Pro shows that an alternative needs to be made. Since my work on MAL Updater OS X works (It detects the titles correctly most of the time), I decide to port it over to Hummingbird and it only took a few hours.
+
+# Why the program is menu driven than showing a popup view like HAPU?
+Menus are actually easier to use. The goal is to follow the KISS principle or "Keep it Simple Stupid." I don't intend to make the program flashy, but make it functional and simple enough so that an average user can set it up and use it. 
+
+# What Players and Streaming Sites does Hachidori Support
+Mplayer, MPV, VLC, Quictime. Streaming Sites like Crunchyroll and Daisuki is currently supported and more is on the way, hopefully.
+
+# Why Hachidori detects the title incorrectly sometimes?
+It's the drawback of automatic detection since the program needs to search in order to get the ID associated with the detected title. Simply put, there is no silver bullet since various fansub groups title the videos slightly differently. However, I'm continuously improving it and also will be adding correction and exception (allow users to specify the right title manually) list capabilities soon.
+
+# Can you add X feature to Hachidori?
+Just ask in the [official forum post](https://forums.hummingbird.me/t/hachidori-open-source-hummingbird-scrobbler-for-os-x/16952) on Hummingbird.me and I will think about it. The program will be updated regularly (few updates per month or so).
