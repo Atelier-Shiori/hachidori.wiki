@@ -7,7 +7,7 @@ This project is [no way associated](https://forums.hummingbird.me/t/hachidori-my
 
 * Crunchyroll and Daisuki Support (more coming soon) when Safari or Chrome is used (Alpha 2)
 
-* Mplayer, mpv, VLC and Quicktime Support
+* Mplayer, mpv, SPlayerX (Alpha 3), VLC and Quicktime Support
 
 * Share Services Support (Twitter, Facebook, Messages, etc) for sharing your thoughts on a show you just updated to social networks
 
@@ -20,6 +20,8 @@ This project is [no way associated](https://forums.hummingbird.me/t/hachidori-my
 * Global Shortcut for Ondemand Scrobbling (Keystroke: cmd+shift+u) (Alpha 2)
 
 * Privacy Support (Alpha 2)
+
+* Search Cache (Alpha 3)
 
 # Future Features
 
