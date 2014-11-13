@@ -10,6 +10,9 @@ Mplayer, MPV, VLC, Quicktime Player. Streaming Sites like Crunchyroll and Daisuk
 # Will you add MyAnimeList syncing?
 No, Hachidori is a scrobbler made specifically for Hummingbird.me and not for any other service. However, if you want a program to update your MyAnimeList automatically, use [MAL Updater OS X](http://malclientdev.chikorita157.com), which I also created.
 
+# The program isn't working. No matter how many times I play a file, it won't detect anything?
+Note that you need to activate the scrobbler first or perform a ondemand update before Hachidori can detect what you are watching and then update the list. I decided to have it manual so that it won't impact the energy usage of your computer. If you don't want to set this manually, you can enable the "Start Scrobbling at Startup" option to have Hachidori start it when it launches.
+
 # Why Hachidori detects the title incorrectly sometimes?
 It's the drawback of automatic detection since the program needs to search in order to get the ID associated with the detected title. Simply put, there is no silver bullet since various fansub groups title the videos slightly differently. However, I'm continuously improving it and also will be adding correction and exception (allow users to specify the right title manually) list capabilities soon.
 
