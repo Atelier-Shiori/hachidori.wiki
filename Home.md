@@ -23,9 +23,9 @@ This project is [no way associated](https://forums.hummingbird.me/t/hachidori-my
 
 * Search Cache (Alpha 3)
 
-# Future Features
+* Update Correction and Detection Exception List (for titles that are troublesome to detect or recognized incorrectly) - Exception list will be exportable and sharable (Alpha 4)
 
-* Update Correction and Detection Exception List (for titles that are troublesome to detect or recognized incorrectly) - Exception list will be exportable and sharable
+# Future Features
 
 * Better Recognition Algorithm 
 
