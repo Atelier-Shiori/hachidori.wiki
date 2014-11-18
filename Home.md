@@ -29,7 +29,7 @@ This project is [no way associated](https://forums.hummingbird.me/t/hachidori-my
 
 * Better Recognition Algorithm (for finding IDs for associated titles)
 
-* Implement a recognition engine library that uses lexical analysis via Anitomy C++ library (confirmed working on OS X)
+* Implement a anime video file name recognition engine library that uses lexical analysis via Open Sourced Anitomy C++ library ([confirmed working on OS X](https://github.com/chikorita157/Anitomy-Objc-Wrapper-demo) with minor modifications)
 
 * Bookmarket Support to update streaming Anime from browsers not supported by Apple Scripting Bridge (Firefox, Opera)
 
