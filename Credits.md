@@ -1,0 +1,13 @@
+Hachidori uses the following open source frameworks and classes.Note that this applications license do not apply to these classes/libraries/frameworks
+
+* [OniGuruma Regular Expression Framework](https://github.com/sonoisa/OgreKit) - Licensed under modified BSD license.
+
+* MASPreferences - Licensed under the BSD License
+
+* [DDHotkey](https://github.com/davedelong/DDHotKey) - Licensed under ISC License.
+
+* PFMoveApplication - Public Domain
+
+* NSString_stripHtml - Licensed under MIT License
+
+* ASIHTTPRequest - Licensed under New BSD License
