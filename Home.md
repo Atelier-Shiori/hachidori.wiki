@@ -27,7 +27,9 @@ This project is [no way associated](https://forums.hummingbird.me/t/hachidori-my
 
 # Future Features
 
-* Better Recognition Algorithm 
+* Better Recognition Algorithm (for finding IDs for associated titles)
+
+* Implement a recognition engine library that uses lexical analysis via Anitomy C++ library (confirmed working on OS X)
 
 * Bookmarket Support to update streaming Anime from browsers not supported by Apple Scripting Bridge (Firefox, Opera)
 
