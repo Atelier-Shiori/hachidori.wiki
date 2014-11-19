@@ -11,3 +11,5 @@ Hachidori uses the following open source frameworks and classes.Note that this a
 * NSString_stripHtml - Licensed under MIT License
 
 * ASIHTTPRequest - Licensed under New BSD License
+
+* Toolbar icons from [gemicon.net](http://gemicon.net)
