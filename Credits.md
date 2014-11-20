@@ -12,4 +12,6 @@ Hachidori uses the following open source frameworks and classes.Note that this a
 
 * ASIHTTPRequest - Licensed under New BSD License
 
+* [Anitomy](https://github.com/erengy/anitomy) via Anitomy Objective C Wrapper - Licensed under GNU Public License version 3 (Source code and license included in this repo)
+
 * Toolbar icons from [gemicon.net](http://gemicon.net)
