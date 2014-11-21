@@ -21,16 +21,18 @@ Once the program detects a title, you can edit the status such as watch status, 
 Also, you can share your thoughts to various social networks by clicking the "Share" button.
 
 ## Other Preferences Options
-Set Newly Scrobbled Titles to Private - This will apply the private privacy setting by default. Privacy settings can be updated with Edit Status feature.
+* Set Newly Scrobbled Titles to Private - This will apply the private privacy setting by default. Privacy settings can be updated with Edit Status feature.
+
+* Use New Recognition Engine - If enabled, Hachidori will use Anitomy library to recognize anime titles and episodes from an Anime video file.
+
+* Check Alternative Titles - If enabled, Hachidori will also check alternative titles when finding the associated ID for the detected title
 
 ### UI Setting (OS X 10.10 or Later)
 Modifying these settings require a relaunch.
 
-**Disable Yosemite Style Title Bar**
-This will revert the title bar back to the style in OS X 10.9 and earlier.
+* Disable Yosemite Style Title Bar - This will revert the title bar back to the style in OS X 10.9 and earlier.
 
-**Disable Vibrancy**
-By default, vibrance effect is enabled, but you can disable it buy enabling this option.
+* Disable Vibrancy - By default, vibrance effect is enabled, but you can disable it buy enabling this option.
 
 # License
 Hachidori is licensed under the New BSD License. You may make modifications to the program or release your own versions as long the copyright remains in tact on the About Screen and the Source Code
