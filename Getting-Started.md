@@ -32,7 +32,7 @@ Modifying these settings require a relaunch.
 
 * Disable Yosemite Style Title Bar - This will revert the title bar back to the style in OS X 10.9 and earlier.
 
-* Disable Vibrancy - By default, vibrance effect is enabled, but you can disable it buy enabling this option.
+* Disable Vibrancy - By default, vibrance effect is enabled, but you can disable it by enabling this option.
 
 # License
 Hachidori is licensed under the New BSD License. You may make modifications to the program or release your own versions as long the copyright remains in tact on the About Screen and the Source Code
