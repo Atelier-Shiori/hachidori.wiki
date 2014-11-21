@@ -29,7 +29,9 @@ This project is [no way associated](https://forums.hummingbird.me/t/hachidori-my
 
 # Future Features
 
-* Better Recognition Algorithm (for finding IDs for associated titles)
+* Better Recognition Algorithm (for finding IDs for associated titles) - (Alternative Title checking was added)
+
+* Replace ASIHTTPRequest
 
 * Bookmarket Support to update streaming Anime from browsers not supported by Apple Scripting Bridge (Firefox, Opera)
 
