@@ -23,23 +23,14 @@ Also, you can share your thoughts to various social networks by clicking the "Sh
 ## Other Preferences Options
 Set Newly Scrobbled Titles to Private - This will apply the private privacy setting by default. Privacy settings can be updated with Edit Status feature.
 
-## Advanced Options (Alpha 4 or later)
-Note that you need to relaunch Hachidori for these options to apply.
+### UI Setting (OS X 10.10 or Later)
+Modifying these settings require a relaunch.
 
-### OS X Yosemite Only
 **Disable Yosemite Style Title Bar**
 This will revert the title bar back to the style in OS X 10.9 and earlier.
-`defaults write moe.ateliershiori.hachidori DisableYosemiteTitleBar -bool true`
-
-To reenable:
-`defaults write moe.ateliershiori.hachidori DisableYosemiteTitleBar -bool false`
 
 **Disable Vibrancy**
-By default, vibrance effect is set, but it can be disabled.
-`defaults write moe.ateliershiori.hachidori DisableYosemiteVibrance -bool true`
-
-To reenable vibrancy:
-`defaults write moe.ateliershiori.hachidori DisableYosemiteVibrance -bool false`
+By default, vibrance effect is enabled, but you can disable it buy enabling this option.
 
 # License
 Hachidori is licensed under the New BSD License. You may make modifications to the program or release your own versions as long the copyright remains in tact on the About Screen and the Source Code
