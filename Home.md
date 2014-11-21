@@ -23,13 +23,13 @@ This project is [no way associated](https://forums.hummingbird.me/t/hachidori-my
 
 * Search Cache (Alpha 3)
 
-* Update Correction and Detection Exception List (for titles that are troublesome to detect or recognized incorrectly) - Exception list will be exportable and sharable (Alpha 4)
+* Update Correction and Detection Exception List (for titles that are troublesome to detect or recognized incorrectly) - Exception list will be exportable and sharable (Beta 1)
+
+* Implement a anime video file name recognition engine library that uses lexical analysis via Open Sourced Anitomy C++ library ([confirmed working on OS X](https://github.com/chikorita157/Anitomy-Objc-Wrapper-demo) with minor modifications) (Beta 1)
 
 # Future Features
 
 * Better Recognition Algorithm (for finding IDs for associated titles)
-
-* Implement a anime video file name recognition engine library that uses lexical analysis via Open Sourced Anitomy C++ library ([confirmed working on OS X](https://github.com/chikorita157/Anitomy-Objc-Wrapper-demo) with minor modifications)
 
 * Bookmarket Support to update streaming Anime from browsers not supported by Apple Scripting Bridge (Firefox, Opera)
 
