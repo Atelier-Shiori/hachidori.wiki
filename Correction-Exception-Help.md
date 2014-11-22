@@ -23,3 +23,6 @@ Note that you can change the detected title, but you should leave this alone and
 * Import - Allows you to import an exceptions rules (in JSON format)
 
 * Export - Allows you to export your exception rules (useful if you have multiple computers)
+
+# Ignore Directories
+This option allows you to add directories you don't want Hachidori update titles for. You should use this if you are playing video files stored in folders that are not Anime related.
