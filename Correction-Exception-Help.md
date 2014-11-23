@@ -12,17 +12,25 @@ You will be presented with this window. Pick the correct title from the list or 
 Also, you can choose to delete the incorrect title from the list on correction if you know it's incorrect. If it updates a title that is on your list already and not the right title to update, uncheck this opinion. Once done, it will create an exception rule so that Hachidori will update the right file for the title it detects. This can be managed in Preferences.
 
 # Exception Preferences
-![](http://skitch.chikorita157.com/hachidorihelp/exceptionpreferences.jpg)
+## Anime Exceptions
+![](http://skitch.chikorita157.com/hachidorihelp/Exceptions1.jpg)
 
-Under the Exception Pane, you can manage these rules. The Add and Remove buttons does what you expect. Add allows you to create a new rule for a detected title from a file or legal stream. Remove deletes a selected row from the list. 
+In the Anime Selections tab, you can manage these rules. The Add and Remove buttons does what you expect. Add allows you to create a new rule for a detected title from a file or legal stream. Remove deletes a selected row from the list. 
 
 Note that you can change the detected title, but you should leave this alone and have the program handle it.
 
-## Other options
+### Other options
 
 * Import - Allows you to import an exceptions rules (in JSON format)
 
 * Export - Allows you to export your exception rules (useful if you have multiple computers)
 
-# Ignore Directories
+## Directory Ignore
+![](http://skitch.chikorita157.com/hachidorihelp/Exceptions2.jpg)
+
 This option allows you to add directories you don't want Hachidori update titles for. You should use this if you are playing video files stored in folders that are not Anime related.
+
+## Title Ignore
+![](http://skitch.chikorita157.com/hachidorihelp/Exceptions3.jpg)
+
+This option allows you to ignore certain file names you don't want Hachidori to detect and update (useful for non Anime video files). Note that the rules allow the use of [Regular Expressions](http://en.wikipedia.org/wiki/Regular_expression) and are case insensitive.
