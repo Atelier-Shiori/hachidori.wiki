@@ -27,13 +27,17 @@ This project is [no way associated](https://forums.hummingbird.me/t/hachidori-my
 
 * Implement a anime video file name recognition engine library that uses lexical analysis via Open Sourced Anitomy C++ library ([confirmed working on OS X](https://github.com/chikorita157/Anitomy-Objc-Wrapper-demo) with minor modifications) (Beta 1)
 
+* Ignore Directories (Beta 1)
+
 # Future Features
 
 * Better Recognition Algorithm (for finding IDs for associated titles) - (Alternative Title checking was added)
 
 * Replace ASIHTTPRequest (maybe)
 
-* Ignore List (Directories and File Names in Regular Expressions)
+* Add Episode Number Correction
+
+* Regular Expression Ignore Rules 
 
 * Bookmarket Support to update streaming Anime from browsers not supported by Apple Scripting Bridge (Firefox, Opera)
 
