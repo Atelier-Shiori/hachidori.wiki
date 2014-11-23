@@ -29,6 +29,8 @@ This project is [no way associated](https://forums.hummingbird.me/t/hachidori-my
 
 * Ignore Directories (Beta 1)
 
+* Ignore filenames with Regular Expressions support (Beta 1)
+
 # Future Features
 
 * Better Recognition Algorithm (for finding IDs for associated titles) - (Alternative Title checking was added)
@@ -36,8 +38,6 @@ This project is [no way associated](https://forums.hummingbird.me/t/hachidori-my
 * Replace ASIHTTPRequest (maybe)
 
 * Add Episode Number Correction
-
-* Regular Expression Ignore Rules 
 
 * Bookmarket Support to update streaming Anime from browsers not supported by Apple Scripting Bridge (Firefox, Opera)
 
