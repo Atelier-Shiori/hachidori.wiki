@@ -33,4 +33,4 @@ This option allows you to add directories you don't want Hachidori update titles
 ## Title Ignore
 ![](http://skitch.chikorita157.com/hachidorihelp/Exceptions3.jpg)
 
-This option allows you to ignore certain file names you don't want Hachidori to detect and update (useful for non Anime video files). Note that the rules allow the use of [Regular Expressions](http://en.wikipedia.org/wiki/Regular_expression) and are case insensitive.
+This option allows you to ignore certain file names you don't want Hachidori to detect and update (useful for non Anime video files). Note that the rules allow the use of [Regular Expressions](http://en.wikipedia.org/wiki/Regular_expression) and are case insensitive. Here are the [list of regular expressions](http://www.geocities.jp/kosako3/oniguruma/doc/RE.txt) supported by the Oniguruma Regular Expressions engine used for Hachidori.
