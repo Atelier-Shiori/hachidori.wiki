@@ -1,4 +1,4 @@
-# 1.0 Alpha 3 Release Notes (November 13th, 2014)
+# 1.0 Alpha 3 (November 13th, 2014)
 ##New Features
 
 * SPlayer Support
