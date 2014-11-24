@@ -5,37 +5,37 @@ This project is [no way associated](https://forums.hummingbird.me/t/hachidori-my
 # Features
 * Automatic and Ondemand Scrobbling of currently playing Anime
 
-* Crunchyroll and Daisuki Support (more coming soon) when Safari or Chrome is used (Alpha 2)
+* Crunchyroll and Daisuki Support (more coming soon) when Safari, Webkit or Chrome is used
 
-* Mplayer, mpv, SPlayerX (Alpha 3), VLC and Quicktime Support
+* Mplayer, mpv, SPlayerX, VLC and Quicktime Support
 
 * Share Services Support (Twitter, Facebook, Messages, etc) for sharing your thoughts on a show you just updated to social networks
 
 * Scrobble History
 
-* Status Updating of last updated show (show status, rating and notes can be edited) (Alpha 2)
+* Status Updating of last updated show (show status, episode, rating, privacy setting and notes can be edited) 
 
 * Basic Show Information on the show the Scrobbler last updated
 
-* Global Shortcut for Ondemand Scrobbling (Keystroke: cmd+shift+u) (Alpha 2)
+* Global Shortcut for Ondemand Scrobbling (Keystroke: cmd+shift+u) 
 
-* Privacy Support (Alpha 2)
+* Privacy Support 
 
-* Search Cache (Alpha 3)
+* Search Cache - Caches found anime ids with detected video titles
 
-* Update Correction and Detection Exception List (for titles that are troublesome to detect or recognized incorrectly) - Exception list will be exportable and sharable (Beta 1)
+* Update Correction and Detection Exception List (for titles that are troublesome to detect or recognized incorrectly) - Exception list is exportable and importable in JSON format
 
-* Implement a anime video file name recognition engine library that uses lexical analysis via Open Sourced Anitomy C++ library ([confirmed working on OS X](https://github.com/chikorita157/Anitomy-Objc-Wrapper-demo) with minor modifications) (Beta 1)
+* Uses Open Sourced Anitomy C++ library ([confirmed working on OS X](https://github.com/chikorita157/Anitomy-Objc-Wrapper-demo) with minor modifications) for accurate title and episode detection.
 
-* Ignore Directories (Beta 1)
+* Ignore Directories with videos you don't want Hachidori to detect
 
-* Ignore filenames with Regular Expressions support (Beta 1)
+* Ignore filenames with Regular Expressions support
 
 # Near Future Fixes to Final Release
 
 * Change Mashape API URLS to Official API URL (Done!)
 
-* Replace ASIHTTPRequest (maybe)
+* Replace ASIHTTPRequest (maybe or maybe not)
 
 * Change the requests to run asynchronous instead.
 
