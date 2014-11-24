@@ -10,11 +10,13 @@
 * New toolbar icons
 
 ## Fixes and Enhancements
+* Dialog will show instead of a notification when user opens the program the first time to allow easy access to Preferences so that he/she can login.
 * Season detection is now fixed
 * Alternate title is now considered when finding the associated slug for a title and is enabled by default
 * Fixed memory leak when performing an update
 * Removed unnecessary languages and documents with associated frameworks (Sparkle and Ogrekit) resulting in smaller program size.
 * Fixed the Hachidori status menu Icon when the menu is open
+* Notification will no longer appear if Auto Scrobble at startup is enabled
 
 # 1.0 Alpha 3 (November 13th, 2014)
 ##New Features
