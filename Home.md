@@ -48,6 +48,10 @@ This project is [no way associated](https://forums.hummingbird.me/t/hachidori-my
 
 * Localization Support
 
+* Option to confirm new title updates before applying them.
+
+* Offline queuing
+
 # Reserved for Full Client (under a different name, similar codebase)
 * List Management
 * Video Organization
