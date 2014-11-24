@@ -46,6 +46,8 @@ This project is [no way associated](https://forums.hummingbird.me/t/hachidori-my
 
 * Localization Support
 
+* Make hotkeys customizable and add global hotkey to show Status Window
+
 # Reserved for Full Client (under a different name, similar codebase)
 * List Management
 * Video Organization
