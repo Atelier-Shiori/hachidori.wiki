@@ -31,16 +31,22 @@ This project is [no way associated](https://forums.hummingbird.me/t/hachidori-my
 
 * Ignore filenames with Regular Expressions support (Beta 1)
 
-# Future Features
+# Near Future Fixes to Final Release
 
-* Better Recognition Algorithm (for finding IDs for associated titles) - (Alternative Title checking was added)
+* Change Mashape API URLS to Official API URL (Done!)
 
 * Replace ASIHTTPRequest (maybe)
 
-* Add Episode Number Correction
+* Change the requests to run asynchronous instead.
 
+* Code refractoring
+
+# Future Features (Next Major Release 1.1)
 * Bookmarket Support to update streaming Anime from browsers not supported by Apple Scripting Bridge (Firefox, Opera)
 
-* Basic List Management
-
 * Localization Support
+
+# Reserved for Full Client (under a different name, similar codebase)
+* List Management
+* Video Organization
+* Torrent Tracker
