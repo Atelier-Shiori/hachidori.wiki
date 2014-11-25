@@ -1,3 +1,13 @@
+# 1.0 Beta 2 (November 25th, 2014)
+## New Features
+* Share options are now accessible from the main Hachidori status item Menu 
+
+## Fixes and Enhancements
+* Last updated title and episode is moved to the main status item menu
+* Fixed Episode correction
+* Change the API URLs to use the official Hummingbird API URLs instead of Mashape
+* Fixed issue where alternate title tagline will show when a title does not have any
+
 # 1.0 Beta 1 (November 24th, 2014)
 ## New Features
 * Anime Exceptions List and ability to correct incorrectly detected Anime Titles. Anime exception lists are exportable/importable
