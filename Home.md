@@ -35,7 +35,7 @@ This project is [no way associated](https://forums.hummingbird.me/t/hachidori-my
 
 * Change Mashape API URLS to Official API URL (Done!)
 
-* Replace ASIHTTPRequest with NSURLConnection
+* Replace ASIHTTPRequest with NSURLConnection (Done!)
 
 * Code refractoring
 
