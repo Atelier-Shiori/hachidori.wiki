@@ -35,13 +35,13 @@ This project is [no way associated](https://forums.hummingbird.me/t/hachidori-my
 
 * Change Mashape API URLS to Official API URL (Done!)
 
-* Replace ASIHTTPRequest with AFNetworking
-
-* Change the requests to run asynchronous instead.
+* Replace ASIHTTPRequest with NSURLConnection
 
 * Code refractoring
 
 * Make hotkeys customizable and add global hotkey to show Status Window
+
+* MyAnimeList Syncing Support
 
 # Future Features (Next Major Release 1.1)
 * Bookmarket Support to update streaming Anime from browsers not supported by Apple Scripting Bridge (Firefox, Opera)
