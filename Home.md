@@ -41,16 +41,17 @@ This project is [no way associated](https://forums.hummingbird.me/t/hachidori-my
 
 * Make hotkeys customizable and add global hotkey to show Status Window
 
-* MyAnimeList Syncing Support
+* Confirm update before applying (option to set it for new or existing titles)
 
 # Future Features (Next Major Release 1.1)
 * Bookmarket Support to update streaming Anime from browsers not supported by Apple Scripting Bridge (Firefox, Opera)
 
 * Localization Support
 
-* Option to confirm new title updates before applying them.
-
 * Offline queuing
+
+# Near Future
+* MyAnimeList Syncing Support (When APIs makes this possible)
 
 # Reserved for Full Client (under a different name, similar codebase)
 * List Management
