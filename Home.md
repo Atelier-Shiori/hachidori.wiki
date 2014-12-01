@@ -41,7 +41,7 @@ This project is [no way associated](https://forums.hummingbird.me/t/hachidori-my
 
 * Make hotkeys customizable and add global hotkey to show Status Window
 
-* Confirm update before applying (option to set it for new or existing titles)
+* Confirm update before applying (option to set it for new or existing titles) (Done!)
 
 # Future Features (Next Major Release 1.1)
 * Bookmarket Support to update streaming Anime from browsers not supported by Apple Scripting Bridge (Firefox, Opera)
