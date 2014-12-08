@@ -4,7 +4,9 @@ Hachidori uses the following open source frameworks and classes.Note that this a
 
 * MASPreferences - Licensed under the BSD License
 
-* [DDHotkey](https://github.com/davedelong/DDHotKey) - Licensed under ISC License.
+* MASShortcut - Licensed under the BSD License
+
+* [DDHotkey](https://github.com/davedelong/DDHotKey) - Licensed under ISC License. (Up to Beta 2)
 
 * PFMoveApplication - Public Domain
 
