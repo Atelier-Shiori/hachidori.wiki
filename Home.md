@@ -43,14 +43,14 @@ This project is [no way associated](https://forums.hummingbird.me/t/hachidori-my
 
 * Confirm update before applying (option to set it for new or existing titles) (Done!)
 
-* Possibly add option to share thoughts to the Hummingbird feed.
-
 # Future Features (Next Major Release 1.1)
 * Bookmarket Support to update streaming Anime from browsers not supported by Apple Scripting Bridge (Firefox, Opera)
 
 * Localization Support
 
 * Offline queuing
+
+* Possibly add option to share thoughts to the Hummingbird feed.
 
 # Near Future
 * MyAnimeList Syncing Support (When APIs makes this possible)
