@@ -39,9 +39,11 @@ This project is [no way associated](https://forums.hummingbird.me/t/hachidori-my
 
 * Code refractoring
 
-* Make hotkeys customizable and add global hotkey to show Status Window
+* Make hotkeys customizable and add global hotkey to show Status Window (Done!)
 
 * Confirm update before applying (option to set it for new or existing titles) (Done!)
+
+* Possibly add option to share thoughts to the Hummingbird feed.
 
 # Future Features (Next Major Release 1.1)
 * Bookmarket Support to update streaming Anime from browsers not supported by Apple Scripting Bridge (Firefox, Opera)
