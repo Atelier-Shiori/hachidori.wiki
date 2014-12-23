@@ -9,30 +9,34 @@ Note: Passwords are not stored by the program since tokens are used. Do not shar
 # 2. Start the Scrobbler or Perform a Manual Update
 To do this, click on the Hummingbird Icon icon and then click "Start Scrobbling." The program will start checking for playing files every 5 minutes and if a video file is playing, it will do its magic. Once updated, if the same video file is playing or an earlier episode, it will not update the list.
 
-If you want to just update your list now while watching a show, just click the "Update Now" menu option or press CMD+Shift+U.
+If you want to just update your list now while watching a show, just click the "Update Now" menu option or using the recorded hotkey for Ondemand Scrobbling.
 
 Hint: You can have scrobbling start automatically by enabling the "Start Scrobbling at Startup" option in General Preferences.
 
 Players and Streaming Sites supported by Hachidori are MPlayer (Mplayer OS X Extended, Mplayer, MplayerX), mpv, VLC, Quicktime Player, Crunchyroll and Daisuki. Streaming detection only works in Safari and Google Chrome.
 
 # Other Things
-Once the program detects a title, you can edit the status such as watch status, rating, notes and privacy settings for that title by clicking the Edit Status button (or the icon with a piece of paper and a pencil) or clicking the Hachidori Menu Icon > Last Scrobbled Title > Update Status. Also, you can view the history of what Anime the program scrobbled in the past by clicking the stopwatch icon or "View History" toolbar icon. 
+Once the program detects a title, you can edit the status such as watch status, rating, notes, episode number and privacy settings for that title by clicking the Edit Status button (or the icon with a piece of paper and a pencil) or clicking the Hachidori Menu Icon > Update/Correct > Update Status. Also, you can view the history of what Anime the program scrobbled in the past by clicking the stopwatch icon or "View History" toolbar icon. 
 
-Also, you can share your thoughts to various social networks by clicking the "Share" button.
+Also, you can share your thoughts to various social networks by clicking the "Share" button or clicking on one of the social network options on the Hachidori Menu under the Share submenu.
 
 ## Other Preferences Options
+* Start Hachidori at startup - When you start your computer, Hachidori will automatically launch
+* Confirm newly scrobbled titles or Confirm before updating title - This allows you to confirm the update before applying them to the library. You can confirm updates by clicking the notification, clicking the "Confirm Update" from the Hachidori menu or using a recorded Hotkey for it.
 * Set Newly Scrobbled Titles to Private - This will apply the private privacy setting by default. Privacy settings can be updated with Edit Status feature.
-
-* Use New Recognition Engine - If enabled, Hachidori will use Anitomy library to recognize anime titles and episodes from an Anime video file.
-
-* Check Alternative Titles - If enabled, Hachidori will also check alternative titles when finding the associated ID for the detected title
 
 ### UI Setting (OS X 10.10 or Later)
 Modifying these settings require a relaunch.
 
 * Disable Yosemite Style Title Bar - This will revert the title bar back to the style in OS X 10.9 and earlier.
 
-* Disable Vibrancy - By default, vibrance effect is enabled, but you can disable it by enabling this option.
+* Disable Vibrancy - By default, vibrance effect is enabled, but you can disable it by enabling this option.'
+
+## Login
+* Reauthorize - If the program notifies that the user credentials expired, you can reauthorize your account by using this option. You need to input the password for the account you are currently logged into to generate a new token.
+
+## Hotkeys
+This preference pane allows you to customize global hotkeys for the following functions: Confirm Update, Scrobble Now, Show Status Window, Toggle Automatic Scrobbling. Key combinations with Shift+CMD+(Whatever key) (e.g. Shift+CMD+U) is recommended.
 
 # License
 Hachidori is licensed under the New BSD License. You may make modifications to the program or release your own versions as long the copyright remains in tact on the About Screen and the Source Code
