@@ -7,7 +7,7 @@ FAQ and Change log can be seen at the [official website](http://hachidori.atelie
 # Features
 * Automatic and Ondemand Scrobbling of currently playing Anime
 
-* Crunchyroll and Daisuki Support (more coming soon) when Safari, Webkit or Chrome is used
+* Crunchyroll, Daisuki, AnimeLab, Anime News Network and Viz Support (more coming soon) when Safari, Webkit or Chrome is used
 
 * Mplayer, mpv, SPlayerX, VLC and Quicktime Support
 
@@ -32,6 +32,8 @@ FAQ and Change log can be seen at the [official website](http://hachidori.atelie
 * Ignore Directories with videos you don't want Hachidori to detect
 
 * Ignore filenames with Regular Expressions support
+
+* Unit Tests for testing for the correct AniID with a set dataset
 
 # Near Future Fixes to Final Release
 
