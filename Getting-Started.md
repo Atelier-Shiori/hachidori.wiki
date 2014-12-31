@@ -41,7 +41,7 @@ This preference pane allows you to customize global hotkeys for the following fu
 # License
 Hachidori is licensed under the New BSD License. You may make modifications to the program or release your own versions as long the copyright remains in tact on the About Screen and the Source Code
 
-Copyright © 2009-2014, Atelier Shiori.
+Copyright © 2009-2015, Atelier Shiori.
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met: 
