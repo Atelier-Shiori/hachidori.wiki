@@ -4,7 +4,7 @@ This project is [no way associated](https://forums.hummingbird.me/t/hachidori-my
 
 FAQ and Change log can be seen at the [official website](http://hachidori.ateliershiori.moe).
 
-# Features
+# Features as of 1.0 Final
 * Automatic and Ondemand Scrobbling of currently playing Anime
 
 * Crunchyroll, Daisuki, AnimeLab, Anime News Network and Viz Support (more coming soon) when Safari, Webkit or Chrome is used
@@ -19,7 +19,7 @@ FAQ and Change log can be seen at the [official website](http://hachidori.atelie
 
 * Basic Show Information on the show the Scrobbler last updated
 
-* Global Shortcut for Ondemand Scrobbling (Keystroke: cmd+shift+u) 
+* Customizable Global Hotkeys (Confirm Update, Toggle Automatic Scrobbling, On Demand Scrobbling, Show Status Window)
 
 * Privacy Support 
 
@@ -35,18 +35,6 @@ FAQ and Change log can be seen at the [official website](http://hachidori.atelie
 
 * Unit Tests for testing for the correct AniID with a set dataset
 
-# Near Future Fixes to Final Release
-
-* Change Mashape API URLS to Official API URL (Done!)
-
-* Replace ASIHTTPRequest with NSURLConnection (Done!)
-
-* Code refractoring
-
-* Make hotkeys customizable and add global hotkey to show Status Window (Done!)
-
-* Confirm update before applying (option to set it for new or existing titles) (Done!)
-
 # Future Features (Next Major Release 1.1)
 * Bookmarket Support to update streaming Anime from browsers not supported by Apple Scripting Bridge (Firefox, Opera)
 
@@ -56,10 +44,5 @@ FAQ and Change log can be seen at the [official website](http://hachidori.atelie
 
 * Possibly add option to share thoughts to the Hummingbird feed.
 
-# Near Future
+# Near Future (1.2 or beyond)
 * MyAnimeList and Anilist support
-
-# Reserved for Full Client (under a different name, similar codebase)
-* List Management
-* Video Organization
-* Torrent Tracker
