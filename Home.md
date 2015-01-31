@@ -36,13 +36,16 @@ FAQ and Change log can be seen at the [official website](http://hachidori.atelie
 * Unit Tests for testing for the correct AniID with a set dataset
 
 # Future Features (Next Major Release 1.1)
-* Bookmarket Support to update streaming Anime from browsers not supported by Apple Scripting Bridge (Firefox, Opera)
-
-* Localization Support
-
-* Offline queuing
-
-* Possibly add option to share thoughts to the Hummingbird feed.
+* Auto Exceptions
+* Ability to set Episode Offsets and Thresholds for Anime Exceptions
+* Ability to find unrecognized titles and add them to the exceptions
+* Kodi and Movist support
+* Netflix detection
+* Stream detection under Omniweb
 
 # Near Future (1.2 or beyond)
-* MyAnimeList and Anilist support
+* Bookmarket Support to update streaming Anime from browsers not supported by Apple Scripting Bridge (Firefox, Opera)
+* Localization Support
+* Offline queuing
+* Possibly add option to share thoughts to the Hummingbird feed.
+* Anilist support
