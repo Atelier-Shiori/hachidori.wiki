@@ -35,7 +35,7 @@ FAQ and Change log can be seen at the [official website](http://hachidori.atelie
 
 * Unit Tests for testing for the correct AniID with a set dataset
 
-# Future Features (Next Major Release 1.1)
+# Next Major Release (1.1 - Planned February 4, 2015)
 * Auto Exceptions
 * Ability to set Episode Offsets and Thresholds for Anime Exceptions
 * Ability to find unrecognized titles and add them to the exceptions
@@ -43,9 +43,11 @@ FAQ and Change log can be seen at the [official website](http://hachidori.atelie
 * Netflix detection
 * Stream detection under Omniweb
 
-# Near Future (1.2 or beyond)
+# Near future (1.2)
+* Anilist.co support
+
+# Future Release (1.2 or beyond)
 * Bookmarket Support to update streaming Anime from browsers not supported by Apple Scripting Bridge (Firefox, Opera)
 * Localization Support
 * Offline queuing
 * Possibly add option to share thoughts to the Hummingbird feed.
-* Anilist support
