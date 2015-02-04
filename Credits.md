@@ -1,19 +1,21 @@
 Hachidori uses the following open source frameworks and classes.Note that this applications license do not apply to these classes/libraries/frameworks
 
-* [OniGuruma Regular Expression Framework](https://github.com/sonoisa/OgreKit) - Licensed under modified BSD license.
+* [detectstream](https://github.com/chikorita157/detectstream) - Used for legal stream detection -This is developed by myself and is licensed under GNU Public License version 3
 
-* MASPreferences - Licensed under the BSD License
+* [OniGuruma Regular Expression Framework](https://github.com/sonoisa/OgreKit) - Used for regular expressions and parsing - Licensed under modified BSD license.
 
-* MASShortcut - Licensed under the BSD License
+* [MASPreferences](https://github.com/shpakovski/MASPreferences) - Preferences UI - Licensed under the BSD License
 
-* [DDHotkey](https://github.com/davedelong/DDHotKey) - Licensed under ISC License. (Up to Beta 2)
+* [PFMoveApplication](https://github.com/potionfactory/LetsMove) - Used to move the application to the Applications folder - Licensed under Public Domain
 
-* PFMoveApplication - Public Domain
+* [NSString_stripHtml](https://gist.github.com/ichu501/9462312) - Used to strip HTML from synopsis in now playing window - Licensed under MIT License
 
-* NSString_stripHtml - Licensed under MIT License
+* [NSString+Score](https://github.com/w-m/StringScore) - Used for comparing the score of two matches to ensure accurate matches - Licensed under MIT License
 
-* ASIHTTPRequest (up until Beta 2) - Licensed under New BSD License
+* [MASShortcut](https://github.com/shpakovski/MASShortcut) - Used for Global Hotkey support - Licensed under the BSD License
 
-* [Anitomy](https://github.com/erengy/anitomy) via Anitomy Objective C Wrapper - Licensed under GNU Public License version 3 (Source code and license included in this repo)
+* [Anitomy](https://github.com/erengy/anitomy) - Used to parse video filenames - Licensed under GNU Public License version 3 (Source code and license included in this repo)
+
+* [Sparkle](https://github.com/sparkle-project/Sparkle) - Used for automatic software updating and checking - Licensed under BSD License
 
 * Toolbar icons from [gemicon.net](http://gemicon.net)
