@@ -1,4 +1,4 @@
-![how it looks in preferences](http://skitch.chikorita157.com/hachidori/General.jpg)
+![how it looks in preferences](http://skitch.chikorita157.com/hachidorihelp/General.jpg)
 
 Since some groups have odd episode numbering schemes, especially with series that has split seasons, it can cause Hachidori recognizing certain titles since the detected episode exceeds the total episodes. While 1.1 introduces episode offsets to the Anime Exceptions, some people would rather have this process automated. Auto Anime Exceptions is the solution to this.
 
