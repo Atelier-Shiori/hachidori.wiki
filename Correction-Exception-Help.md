@@ -19,6 +19,8 @@ In the Anime Selections tab, you can manage these rules. The Add and Remove butt
 
 Note that you can change the detected title, but you should leave this alone and have the program handle it.
 
+In 1.1, you can specify episode offsets and thresholds for fansub releases that continually number the episodes for the second season.
+
 ### Other options
 
 * Import - Allows you to import an exceptions rules (in JSON format)
