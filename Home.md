@@ -40,7 +40,7 @@ FAQ and Change log can be seen at the [official website](http://hachidori.atelie
 * Ability to set Episode Offsets and Thresholds for Anime Exceptions
 * Ability to find unrecognized titles and add them to the exceptions
 * Kodi and Movist support
-* Netflix detection
+* Netflix and Plex Media Server detection
 * Stream detection under Omniweb
 * Recognition improvements
 * Improvements in the source code
