@@ -41,7 +41,7 @@ FAQ and Change log can be seen at the [official website](http://hachidori.atelie
 * Ability to find unrecognized titles and add them to the exceptions
 * Kodi and Movist support
 * Netflix and Plex Media Server detection
-* Stream detection under Omniweb
+* Stream detection under Omniweb and Roccat
 * Recognition improvements
 * Improvements in the source code
 
