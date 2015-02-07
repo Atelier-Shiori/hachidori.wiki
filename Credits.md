@@ -10,7 +10,7 @@ Hachidori uses the following open source frameworks and classes.Note that this a
 
 * [NSString_stripHtml](https://gist.github.com/ichu501/9462312) - Used to strip HTML from synopsis in now playing window - Licensed under MIT License
 
-* [NSString+Score](https://github.com/w-m/StringScore) - Used for comparing the score of two matches to ensure accurate matches - Licensed under MIT License
+* [string_score](https://github.com/kurige/string_score) - Used for comparing the score of two matches to ensure accurate matches - Licensed under MIT License
 
 * [MASShortcut](https://github.com/shpakovski/MASShortcut) - Used for Global Hotkey support - Licensed under the BSD License
 
