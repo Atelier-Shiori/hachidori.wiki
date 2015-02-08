@@ -45,13 +45,13 @@ FAQ and Change log can be seen at the [official website](http://hachidori.atelie
 * Recognition improvements
 * Improvements in the source code
 
-# Near future (1.2 - Mid March)
+# Near future (1.1.1 - Mid March)
 * Plex Theater Support via RPC JSON APIs
 * Ability to define players manually
 * Offline Support
 * More Code Refractoring
 
-# Future Release (1.3 or beyond)
+# Future Release (1.2 or beyond)
 * Bookmarket Support to update streaming Anime from browsers not supported by Apple Scripting Bridge (Firefox, Opera)
 * Localization Support
 * Possibly add option to share thoughts to the Hummingbird feed (if API is added).
