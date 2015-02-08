@@ -45,7 +45,7 @@ FAQ and Change log can be seen at the [official website](http://hachidori.atelie
 * Recognition improvements
 * Improvements in the source code
 
-# Near future (1.1.1 - Mid March)
+# Near future (1.1.2 - Mid March)
 * Plex Theater Support via RPC JSON APIs
 * Ability to define players manually
 * Offline Support
