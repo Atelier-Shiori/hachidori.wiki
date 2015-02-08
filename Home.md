@@ -35,7 +35,7 @@ FAQ and Change log can be seen at the [official website](http://hachidori.atelie
 
 * Unit Tests for testing for the correct AniID with a set dataset
 
-# Next Major Release (1.1 - Planned February 7, 2015)
+# Next Major Release (1.1 - Released February 7, 2015)
 * Auto Exceptions
 * Ability to set Episode Offsets and Thresholds for Anime Exceptions
 * Ability to find unrecognized titles and add them to the exceptions
@@ -45,11 +45,13 @@ FAQ and Change log can be seen at the [official website](http://hachidori.atelie
 * Recognition improvements
 * Improvements in the source code
 
-# Near future (1.2)
-* Anilist.co support
+# Near future (1.2 - Mid March)
+* Plex Theater Support via RPC JSON APIs
+* Ability to define players manually
+* Offline Support
+* More Code Refractoring
 
 # Future Release (1.2 or beyond)
 * Bookmarket Support to update streaming Anime from browsers not supported by Apple Scripting Bridge (Firefox, Opera)
 * Localization Support
-* Offline queuing
 * Possibly add option to share thoughts to the Hummingbird feed (if API is added).
