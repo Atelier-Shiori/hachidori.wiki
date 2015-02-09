@@ -3,7 +3,7 @@ While Hachidori will detect most titles correctly most of the time, there may be
 # Correction
 If you feel that the program updated the incorrect title on the list, you can correct this by either clicking the Correct toolbar icon or Last Scrobbled Title > Correct Title
 
-![](http://skitch.chikorita157.com/hachidorihelp/correction.jpg)
+![](http://hachidori.ateliershiori.moe/assets/Search.png)
 
 You will be presented with this window. Pick the correct title from the list or do another search. Press OK once you select the right title. Note that corrections are not reversible once they are done.
 
@@ -13,7 +13,7 @@ Note that you can correct new titles before confirming them when the "Confirm ne
 
 # Exception Preferences
 ## Anime Exceptions
-![](http://skitch.chikorita157.com/hachidorihelp/Exceptions1.jpg)
+![](http://hachidori.ateliershiori.moe/assets/Exceptions.png)
 
 In the Anime Selections tab, you can manage these rules. The Add and Remove buttons does what you expect. Add allows you to create a new rule for a detected title from a file or legal stream. Remove deletes a selected row from the list. 
 
@@ -28,11 +28,11 @@ In 1.1, you can specify episode offsets and thresholds for fansub releases that 
 * Export - Allows you to export your exception rules (useful if you have multiple computers)
 
 ## Directory Ignore
-![](http://skitch.chikorita157.com/hachidorihelp/Exceptions2.jpg)
+![](http://hachidori.ateliershiori.moe/assets/Exceptions-2.png)
 
 This option allows you to add directories you don't want Hachidori update titles for. You should use this if you are playing video files stored in folders that are not Anime related.
 
 ## Title Ignore
-![](http://skitch.chikorita157.com/hachidorihelp/Exceptions3.jpg)
+![](http://hachidori.ateliershiori.moe/assets/Exceptions-3.png)
 
 This option allows you to ignore certain file names you don't want Hachidori to detect and update (useful for non Anime video files). Note that the rules allow the use of [Regular Expressions](http://en.wikipedia.org/wiki/Regular_expression) and are case insensitive. Here are the [list of regular expressions](http://www.geocities.jp/kosako3/oniguruma/doc/RE.txt) supported by the Oniguruma Regular Expressions engine used for Hachidori.
