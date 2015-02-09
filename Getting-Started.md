@@ -40,6 +40,7 @@ Modifying these settings require a relaunch.
 
 ## Hotkeys
 ![](http://hachidori.ateliershiori.moe/assets/Hotkeys.png)
+
 This preference pane allows you to customize global hotkeys for the following functions: Confirm Update, Scrobble Now, Show Status Window, Toggle Automatic Scrobbling. Key combinations with Shift+CMD+(Whatever key) (e.g. Shift+CMD+U) is recommended.
 
 # License
