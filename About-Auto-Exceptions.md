@@ -21,7 +21,7 @@ The latest Auto Exceptions data can be seen [here](https://gist.github.com/chiko
 
 ![screenshot](http://skitch.chikorita157.com/malupdaterhelp/helper1.jpg)
 
-2 Specify where to get the detected title information from. The first button allows you to detect from an existing video file and the second, from an open stream on a legal streaming site such as Crunchyroll (Note that Hachidori 1.1.2 will support ALL rules, meaning that they will apply to all releases).
+2 Specify where to get the detected title information from. The first button allows you to detect from an existing video file and the second, from an open stream on a legal streaming site such as Crunchyroll (Note that Hachidori 1.1.2 will support ALL rules, meaning that they will apply to all releases. Just specify ALL in the group field.).
 
 ![screenshot](http://skitch.chikorita157.com/malupdaterhelp/helper2.jpg)
 
