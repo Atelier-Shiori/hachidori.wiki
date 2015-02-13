@@ -1,19 +1,21 @@
 You have downloaded Hachidori and you don't know what to do. Here are some simple steps to get it working.
 
+Need help, have a feature request or encounter a bug? Post it at the [Hachidori Topic on the Hummingbird Forums](https://forums.hummingbird.me/t/hachidori-open-source-hummingbird-scrobbler-for-os-x/16952) or create an issue [here](https://github.com/chikorita157/hachidori/issues).
+
 # 1. Set your User name and Password
-You should see a dialog message box stating that you need to login. To login for the first time, click Yes to show the Preferences window. Alternately, click the Hummingbird icon on the Menu bar, Click Preferences and then click Login. Then type your Hachidori Username and Password and then click Save Login.
+You should see a dialog message box stating that you need to login. To login for the first time, click Yes to show the Preferences window. It will take you to the Login pane for you to login. Alternately, click the Hummingbird icon on the Menu bar, Click Preferences and then click Login. Then type your Hachidori Username and Password and then click Login.
 ![](http://skitch.chikorita157.com/howtologin.jpg)
 
-Note: Passwords are not stored by the program since tokens are used and they do expire. Do not share this token with other people. 
+Note: Passwords are not stored by the program since tokens are used and they do expire. Do not share this token with other people. This token will be saved to the login Keychain in the future once this application is Gatekeeper signed.
 
 # 2. Start the Scrobbler or Perform a Manual Update
 To do this, click on the Hummingbird Icon icon and then click "Start Scrobbling." The program will start checking for playing files every 5 minutes and if a video file is playing, it will do its magic. Once updated, if the same video file is playing or an earlier episode, it will not update the list.
 
 If you want to just update your list now while watching a show, just click the "Update Now" menu option or using the recorded hotkey for Ondemand Scrobbling.
 
-Hint: You can have scrobbling start automatically by enabling the "Start Scrobbling at Startup" option in General Preferences.
+Hint: You can have scrobbling start automatically at launch by enabling the "Start Scrobbling at Startup" option in General Preferences.
 
-Players and Streaming Sites supported by Hachidori are MPlayer (Mplayer OS X Extended, Mplayer, MplayerX), mpv, VLC, Quicktime Player, Crunchyroll, Daisuki, Anilab, Anime News Network and Viz. Streaming detection only works in Safari (including Webkit) and Google Chrome.
+Players and Streaming Sites supported by Hachidori are MPlayer (Mplayer OS X Extended, Mplayer, MplayerX), mpv, Movist, VLC, Kodi, Quicktime Player, Crunchyroll, Daisuki, Anilab, Anime News Network, Viz, Netflix and Plex Media Server. Streaming detection only works in Safari (including Webkit), Omniweb, Roccat and Google Chrome. Note that Netflix detection will only work in Safari, but sites that require HTML scraping won't be supported by Chrome.
 
 # Other Things
 Once the program detects a title, you can edit the status such as watch status, rating, notes, episode number and privacy settings for that title by clicking the Edit Status button (or the icon with a piece of paper and a pencil) or clicking the Hachidori Menu Icon > Update/Correct > Update Status. Also, you can view the history of what Anime the program scrobbled in the past by clicking the stopwatch icon or "View History" toolbar icon. 
