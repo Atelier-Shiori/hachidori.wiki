@@ -15,7 +15,11 @@ If you want to just update your list now while watching a show, just click the "
 
 Hint: You can have scrobbling start automatically at launch by enabling the "Start Scrobbling at Startup" option in General Preferences.
 
-Players and Streaming Sites supported by Hachidori are MPlayer (Mplayer OS X Extended, Mplayer, MplayerX), mpv, Movist, VLC, Kodi, Quicktime Player, Crunchyroll, Daisuki, Anilab, Anime News Network, Viz, Netflix and Plex Media Server. Streaming detection only works in Safari (including Webkit), Omniweb, Roccat and Google Chrome. Note that Netflix detection will only work in Safari, but sites that require HTML scraping won't be supported by Chrome.
+Players and Streaming Sites supported by Hachidori are
+* Supported Players: MPlayer (Mplayer OS X Extended, Mplayer, MplayerX), mpv, Movist, VLC, Kodi and Quicktime Player
+* Supported Streaming Sites: Crunchyroll, Daisuki, Anilab, Anime News Network, Viz, Netflix and Plex Media Server. 
+
+Note that Streaming detection only works in Safari (including Webkit), Omniweb, Roccat and Google Chrome. Note that Netflix detection will only work in Safari, but sites that require HTML scraping won't be supported by Chrome.
 
 # Other Things
 Once the program detects a title, you can edit the status such as watch status, rating, notes, episode number and privacy settings for that title by clicking the Edit Status button (or the icon with a piece of paper and a pencil) or clicking the Hachidori Menu Icon > Update/Correct > Update Status. Also, you can view the history of what Anime the program scrobbled in the past by clicking the stopwatch icon or "View History" toolbar icon. 
