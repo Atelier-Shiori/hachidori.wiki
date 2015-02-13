@@ -3,7 +3,7 @@ You have downloaded Hachidori and you don't know what to do. Here are some simpl
 Need help, have a feature request or encounter a bug? Post it at the [Hachidori Topic on the Hummingbird Forums](https://forums.hummingbird.me/t/hachidori-open-source-hummingbird-scrobbler-for-os-x/16952) or create an issue [here](https://github.com/chikorita157/hachidori/issues).
 
 # 1. Set your User name and Password
-You should see a dialog message box stating that you need to login. To login for the first time, click Yes to show the Preferences window. It will take you to the Login pane for you to login. Alternately, click the Hummingbird icon on the Menu bar, Click Preferences and then click Login. Then type your Hachidori Username and Password and then click Login.
+You should see a dialog message box stating that you need to login. To login for the first time, click Yes to show the Preferences window. It will take you to the Login pane for you to login. If you happen to dismiss the message box, click the Hummingbird icon on the Menu bar, Click Preferences and then click Login. Then type your Hachidori Username and Password and then click Login.
 ![](http://skitch.chikorita157.com/howtologin.jpg)
 
 Note: Passwords are not stored by the program since tokens are used and they do expire. Do not share this token with other people. This token will be saved to the login Keychain in the future once this application is Gatekeeper signed.
