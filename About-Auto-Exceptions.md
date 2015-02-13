@@ -3,7 +3,7 @@
 Since some groups have odd episode numbering schemes, especially with series that has split seasons, it can cause Hachidori recognizing certain titles since the detected episode exceeds the total episodes. While 1.1 introduces episode offsets to the Anime Exceptions, some people would rather have this process automated. Auto Anime Exceptions is the solution to this.
 
 # How to enable
-By default, Auto Anime Exceptions is disabled by default. To enable it, go to Preferences and check "Enable Auto Exceptions." When enabled, it will retrieve an exception list from the internet. Afterwards, this list gets upgraded once a week when you scrobble to ensure you have the latest exceptions data. Disabling it will give you an option to clear that data if you don't want to use this feature.
+By default, Auto Anime Exceptions is enabled. When enabled, it will download the latest exceptions data. Afterwards, this list gets upgraded once a week when you scrobble to ensure you have the latest rules. Disabling it will give you an option to clear that data if you don't want to use this feature.
 
 # How it works
 Using the group name from the video file name, it will check if there is any special rules (this includes legal streaming sites). Afterwards, it applies them before doing the update process.
@@ -21,7 +21,7 @@ The latest Auto Exceptions data can be seen [here](https://gist.github.com/chiko
 
 ![screenshot](http://skitch.chikorita157.com/malupdaterhelp/helper1.jpg)
 
-2 Specify where to get the detected title information from. The first button allows you to detect from an existing video file and the second, from an open stream on a legal streaming site such as Crunchyroll. 
+2 Specify where to get the detected title information from. The first button allows you to detect from an existing video file and the second, from an open stream on a legal streaming site such as Crunchyroll (Note that Hachidori 1.1.2 will support ALL rules, meaning that they will apply to all releases).
 
 ![screenshot](http://skitch.chikorita157.com/malupdaterhelp/helper2.jpg)
 
