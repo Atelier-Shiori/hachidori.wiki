@@ -31,6 +31,7 @@ Also, you can share your thoughts to various social networks by clicking the "Sh
 * Start Hachidori at startup - When you start your computer, Hachidori will automatically launch
 * Confirm newly scrobbled titles or Confirm before updating title - This allows you to confirm the update before applying them to the library. You can confirm updates by clicking the notification, clicking the "Confirm Update" from the Hachidori menu or using a recorded Hotkey for it.
 * Set Newly Scrobbled Titles to Private - This will apply the private privacy setting by default. Privacy settings can be updated with Edit Status feature.
+* Monitor Rewatches - If enabled, Hachidori will automatically keep track of rewatching status (e.g. playing an earlier episode of a completed series). (1.1.5 or later)
 * Enable Search Cache - Hachidori will store the detected title with the found title id to make scrobbling faster. If you have problems with incorrect titles being updated (which is unlikely), you can always clear the search cache.
 * Enable Auto Exceptions - Read more about it on [this page](https://github.com/chikorita157/hachidori/wiki/About-Auto-Exceptions)
 
