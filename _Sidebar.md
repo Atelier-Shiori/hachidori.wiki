@@ -6,4 +6,5 @@
 * [About Auto Exceptions](https://github.com/chikorita157/hachidori/wiki/About-Auto-Exceptions)
 * [Advanced Options](https://github.com/chikorita157/hachidori/wiki/Advanced-Options)
 * [Correction and Exceptions Help](https://github.com/chikorita157/hachidori/wiki/Correction-Exception-Help)
+* [AppleScript Support](https://github.com/chikorita157/hachidori/wiki/About-AppleScript-Support)
 * [Credits](https://github.com/chikorita157/hachidori/wiki/Credits)
