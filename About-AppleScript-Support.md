@@ -10,8 +10,10 @@ Hachidori has three Applescript commands you can use. Here is all of these comma
 
 → text : Currently playing information in JSON. If there is nothing playing, it will return a blank array.
 
-Example: ``
-{"id":"dungeon-ni-deai-wo-motomeru-no-wa-machigatteiru-no-darou-ka","scrobbledactualtitle":"Dungeon ni Deai wo Motomeru no wa Machigatteiru no Darou ka","source":"mplayer","scrobbledtitle":"Dungeon ni Deai wo Motomeru no wa Machigatteiru no Darou ka","scrobbledEpisode":"11"}``
+Example: 
+```json
+{"id":"dungeon-ni-deai-wo-motomeru-no-wa-machigatteiru-no-darou-ka","scrobbledactualtitle":"Dungeon ni Deai wo Motomeru no wa Machigatteiru no Darou ka","source":"mplayer","scrobbledtitle":"Dungeon ni Deai wo Motomeru no wa Machigatteiru no Darou ka","scrobbledEpisode":"11"}
+```
 
 **scrobblenow** _v_ : Tells Hachidori to perform an on demand scrobble.
 
