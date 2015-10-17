@@ -6,7 +6,7 @@ Need help, have a feature request or encounter a bug? Post it at the [Hachidori 
 You should see a dialog message box stating that you need to login. To login for the first time, click Yes to show the Preferences window. It will take you to the Login pane for you to login. If you happen to dismiss the message box, click the Hummingbird icon on the Menu bar, Click Preferences and then click Login. Then type your Hachidori Username and Password and then click Login.
 ![](http://skitch.chikorita157.com/howtologin.jpg)
 
-Note: Passwords are not stored by the program since tokens are used and they do expire. Do not share this token with other people. This token will be saved to the login Keychain in the future once this application is Gatekeeper signed.
+Note: As of 1.1.7, user account information and Hummingbird Auth token is now stored in the login Keychain. Do not modify any of the keychain items for Hachidori or you will have to login again.
 
 # 2. Start the Scrobbler or Perform a Manual Update
 To do this, click on the Hummingbird Icon icon and then click "Start Scrobbling." The program will start checking for playing files every 5 minutes and if a video file is playing, it will do its magic. Once updated, if the same video file is playing or an earlier episode, it will not update the list.
