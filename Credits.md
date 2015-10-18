@@ -16,4 +16,6 @@ Hachidori uses the following open source frameworks and classes.Note that this a
 
 * [Sparkle](https://github.com/sparkle-project/Sparkle) - Used for automatic software updating and checking - Licensed under BSD License
 
+* [SSKeychain](https://github.com/soffes/sskeychain) - Used to store account information and Hummingbird API Auth token. Licensed under MIT License
+
 * Toolbar icons from [gemicon.net](http://gemicon.net)
