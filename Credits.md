@@ -12,7 +12,7 @@ Hachidori uses the following open source frameworks and classes.Note that this a
 
 * [MASShortcut](https://github.com/shpakovski/MASShortcut) - Used for Global Hotkey support - Licensed under the BSD License
 
-* [Anitomy](https://github.com/erengy/anitomy) - Used to parse video filenames - Licensed under GNU Public License version 3 (Source code and license included in this repo)
+* [Anitomy](https://github.com/erengy/anitomy) - Used to parse video filenames - Licensed under Mozilla Public License Version 2 (Source code and license included in this repo)
 
 * [Sparkle](https://github.com/sparkle-project/Sparkle) - Used for automatic software updating and checking - Licensed under BSD License
 
