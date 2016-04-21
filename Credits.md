@@ -1,5 +1,7 @@
 Hachidori uses the following open source frameworks and classes.Note that this applications license do not apply to these classes/libraries/frameworks
 
+* [Atarashii API](https://bitbucket.org/ratan12/atarashii-api) - Not included, but Hachidori uses this unofficial MAL API to make update MAL Syncing functionality possible. Licensed under Apache Public License 2.0
+
 * [detectstream](https://github.com/chikorita157/detectstream) - Used for legal stream detection -This is developed by myself and is licensed under GNU Public License version 3
 
 * [OniGuruma Regular Expression Framework](https://github.com/sonoisa/OgreKit) - Used for regular expressions and parsing - Licensed under modified BSD license.
