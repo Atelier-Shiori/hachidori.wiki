@@ -20,4 +20,6 @@ Hachidori uses the following open source frameworks and classes.Note that this a
 
 * [SSKeychain](https://github.com/soffes/sskeychain) - Used to store account information and Hummingbird API Auth token. Licensed under MIT License
 
+* [OAuth2Client](https://github.com/nxtbgthng/OAuth2Client) - Used to authenticate Kitsu API using OAuth2. Licensed under BSD License
+
 * Toolbar icons from [gemicon.net](http://gemicon.net)
