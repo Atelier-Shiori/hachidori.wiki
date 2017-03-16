@@ -1,3 +1,4 @@
+While I maintain the code mostly by myself, contributing any pull requests or issues are subject to this Code of Conduct.
 
 ## Our Pledge
 
