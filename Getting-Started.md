@@ -11,15 +11,15 @@ Note: As of 2.0, Hachidori has transitioned to OAuth2 with Kitsu. You only need 
 # 2. Start the Scrobbler or Perform a Manual Update
 To do this, click on the Hummingbird Icon icon and then click "Start Scrobbling." The program will start checking for playing files every 5 minutes and if a video file is playing, it will do its magic. Once updated, if the same video file is playing or an earlier episode, it will not update the list.
 
-If you want to just update your list now while watching a show, just click the "Update Now" menu option or using the recorded hotkey for Ondemand Scrobbling.
+If you want to just update your list now while watching a show, just click the "Update Now" menu option or using the recorded hotkey for on-demand Scrobbling.
 
 Hint: You can have scrobbling start automatically at launch by enabling the "Start Scrobbling at Startup" option in General Preferences.
 
 Players and Streaming Sites supported by Hachidori are
-* Supported Players: MPlayer (Mplayer OS X Extended, Mplayer, MplayerX), mpv, Movist, VLC, Kodi and Quicktime Player
-* Supported Streaming Sites: Crunchyroll, Daisuki, Anilab, Anime News Network, Viz, Netflix and Plex Media Server. 
+* Supported Players: MPlayer (Mplayer OS X Extended, Mplayer, MplayerX, SMPlayer), IINA, mpv, Movist, VLC, VLCX, Beamer, Squire, Kodi and Quicktime Player
+* Supported Streaming Sites: Crunchyroll, Daisuki, Anilab, Anime News Network, Viz, Funimation, MyAnimeList, Wakanim, Netflix and Plex Media Server. 
 
-Note that Streaming detection only works in Safari (including Webkit), Omniweb, Roccat and Google Chrome. Note that Netflix detection will only work in Safari, but sites that require HTML scraping won't be supported by Chrome.
+Note that Streaming detection only works in Safari (including Webkit), Omniweb, Roccat and Google Chrome. Note that Netflix and Funimation detection will only work in Safari, but sites that require HTML scraping won't be supported by Chrome.
 
 # Other Things
 Once the program detects a title, you can edit the status such as watch status, rating, notes, episode number and privacy settings for that title by clicking the Edit Status button (or the icon with a piece of paper and a pencil) or clicking the Hachidori Menu Icon > Update/Correct > Update Status. Also, you can view the history of what Anime the program scrobbled in the past by clicking the stopwatch icon or "View History" toolbar icon. 
@@ -43,7 +43,7 @@ Modifying these settings require a relaunch.
 * Disable Vibrancy - By default, vibrance effect is enabled, but you can disable it by enabling this option.'
 
 ## Login
-* Reauthorize - If the program notifies that the user credentials expired, you can reauthorize your account by using this option. You need to input the password for the account you are currently logged into to generate a new token.
+* Reauthorize - This is usually not needed since Hachidori will automatically refresh the access token. If you need to, it's always here.
 
 ## Hotkeys
 ![](http://hachidori.ateliershiori.moe/assets/Hotkeys.png)
