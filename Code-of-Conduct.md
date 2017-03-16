@@ -1,4 +1,4 @@
-While I maintain the code mostly by myself, contributing any pull requests or issues are subject to this Code of Conduct.
+While I maintain the code mostly by myself, contributing any pull requests or issues are subject to this Code of Conduct. This code of conduct can also be viewed under the Rules section in the Kitsu group for Hachidori.
 
 ## Our Pledge
 
