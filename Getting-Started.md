@@ -1,12 +1,12 @@
 You have downloaded Hachidori and you don't know what to do. Here are some simple steps to get it working.
 
-Need help, have a feature request or encounter a bug? Post it at the [Hachidori Topic on the Hummingbird Forums](https://forums.hummingbird.me/t/hachidori-open-source-hummingbird-scrobbler-for-os-x/16952) or create an issue [here](https://github.com/chikorita157/hachidori/issues).
+Need help, have a feature request or encounter a bug? File it in the [issues tab](https://github.com/Atelier-Shiori/hachidori/issues).
 
 # 1. Set your User name and Password
 You should see a dialog message box stating that you need to login. To login for the first time, click Yes to show the Preferences window. It will take you to the Login pane for you to login. If you happen to dismiss the message box, click the Hummingbird icon on the Menu bar, Click Preferences and then click Login. Then type your Hachidori Username and Password and then click Login.
-![](http://skitch.chikorita157.com/howtologin.jpg)
+![](http://i.imgur.com/bXoqVQE.png)
 
-Note: As of 1.1.7, user account information and Hummingbird Auth token is now stored in the login Keychain. Do not modify any of the keychain items for Hachidori or you will have to login again.
+Note: As of 2.0, Hachidori has transitioned to OAuth2 with Kitsu. You only need to login with your username and password. The token will be generated and automatically refresh when expired. Beta 3 will require reauthentication since we changed libraries that handles OAuth.
 
 # 2. Start the Scrobbler or Perform a Manual Update
 To do this, click on the Hummingbird Icon icon and then click "Start Scrobbling." The program will start checking for playing files every 5 minutes and if a video file is playing, it will do its magic. Once updated, if the same video file is playing or an earlier episode, it will not update the list.
@@ -52,17 +52,3 @@ This preference pane allows you to customize global hotkeys for the following fu
 
 # License
 Hachidori is licensed under the New BSD License. You may make modifications to the program or release your own versions as long the copyright remains in tact on the About Screen and the Source Code
-
-Copyright © 2009-2015, Atelier Shiori.
-All rights reserved.
-
-Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met: 
-
-1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer. 
-
-2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution. 
-
-3. Neither the name of the Atelier Shiori nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
-
-
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS “AS IS” AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
