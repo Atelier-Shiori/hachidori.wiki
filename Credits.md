@@ -4,6 +4,8 @@ Hachidori uses the following open source frameworks and classes.Note that this a
 
 * [detectstream](https://github.com/chikorita157/detectstream) - Used for legal stream detection -This is developed by myself and is licensed under GNU Public License version 3
 
+* [AFNetworking](https://github.com/AFNetworking/AFNetworking) and [AFOAuth2Manager](https://github.com/AFNetworking/AFOAuth2Manager)- Used to perform oAuth2 Authentication and HTTP requests that do not require synchronous connections - Licensed under MIT License
+
 * [OniGuruma Regular Expression Framework](https://github.com/sonoisa/OgreKit) - Used for regular expressions and parsing - Licensed under modified BSD license.
 
 * [MASPreferences](https://github.com/shpakovski/MASPreferences) - Preferences UI - Licensed under the BSD License
@@ -19,7 +21,5 @@ Hachidori uses the following open source frameworks and classes.Note that this a
 * [Sparkle](https://github.com/sparkle-project/Sparkle) - Used for automatic software updating and checking - Licensed under BSD License
 
 * [SSKeychain](https://github.com/soffes/sskeychain) - Used to store account information and Hummingbird API Auth token. Licensed under MIT License
-
-* [OAuth2Client](https://github.com/nxtbgthng/OAuth2Client) - Used to authenticate Kitsu API using OAuth2. Licensed under BSD License
 
 * Toolbar icons from [gemicon.net](http://gemicon.net)
