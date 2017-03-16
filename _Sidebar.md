@@ -1,4 +1,4 @@
-#Navigation
+# Navigation
 * [Getting Started](https://github.com/chikorita157/hachidori/wiki/Getting-Started)
 * [Features](http://hachidori.ateliershiori.moe/features/)
 * [Frequently Asked Questions](http://hachidori.ateliershiori.moe/faq/)
@@ -8,3 +8,4 @@
 * [Correction and Exceptions Help](https://github.com/chikorita157/hachidori/wiki/Correction-Exception-Help)
 * [AppleScript Support](https://github.com/chikorita157/hachidori/wiki/About-AppleScript-Support)
 * [Credits](https://github.com/chikorita157/hachidori/wiki/Credits)
+* [Code of Conduct](https://github.com/Atelier-Shiori/hachidori/wiki/Code-of-Conduct)
