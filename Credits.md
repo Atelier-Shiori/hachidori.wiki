@@ -6,6 +6,8 @@ Hachidori uses the following open source frameworks and classes.Note that this a
 
 * [AFNetworking](https://github.com/AFNetworking/AFNetworking) and [AFOAuth2Manager](https://github.com/AFNetworking/AFOAuth2Manager)- Used to perform oAuth2 Authentication and HTTP requests that do not require synchronous connections - Licensed under MIT License
 
+* [EasyNSURLConnection](https://github.com/Atelier-Shiori/EasyNSURLConnection) - Used to create synchronous connections - This is developed by myself and is licensed under MIT License
+
 * [OniGuruma Regular Expression Framework](https://github.com/sonoisa/OgreKit) - Used for regular expressions and parsing - Licensed under modified BSD license.
 
 * [MASPreferences](https://github.com/shpakovski/MASPreferences) - Preferences UI - Licensed under the BSD License
