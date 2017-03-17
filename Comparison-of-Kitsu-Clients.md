@@ -24,3 +24,4 @@ Name | Status | Developer | Open source | Platform | Kitsu Support
 Name | Status | Developer | Open source | Language
 -----|--------|-----------|-------------|---------
 [Hibari](https://kitsu.io/groups/hibari-hummingbird-tools) | Active | [wopian](https://kitsu.io/users/wopian) | [Yes](https://github.com/Wopian/hibari) (MIT) | Vue
+[Hummingbird Anime Client](https://git.timshomepage.net/timw4mail/HummingBirdAnimeClient)| Active | [timw4mail](https://kitsu.io/users/timw4mail) | [Yes](https://git.timshomepage.net/timw4mail/HummingBirdAnimeClient/tree/develop) (MIT) | PHP
