@@ -9,7 +9,7 @@ You should see a dialog message box stating that you need to login. To login for
 Note: As of 2.0, Hachidori has transitioned to OAuth2 with Kitsu. You only need to login with your username and password. The token will be generated and automatically refresh when expired. Beta 3 will require reauthentication since we changed libraries that handles OAuth.
 
 # 2. Start the Scrobbler or Perform a Manual Update
-To do this, click on the Hummingbird Icon icon and then click "Start Scrobbling." The program will start checking for playing files every 5 minutes and if a video file is playing, it will do its magic. Once updated, if the same video file is playing or an earlier episode, it will not update the list.
+To do this, click on the Hummingbird Icon icon and then click "Start Scrobbling." The program will start checking for playing files every 5 minutes and if a video file is playing, it will do its magic. Once it detects a file playing, if the same video file is playing or an earlier episode, it will not update the list. Otherwise, it will automatically update the list based on what media file or stream you are playing.
 
 If you want to just update your list now while watching a show, just click the "Update Now" menu option or using the recorded hotkey for on-demand Scrobbling.
 
