@@ -15,4 +15,4 @@ Name | Status | Developer | Open source | Platform
 Name | Status | Developer | Open source | Platform
 -----|--------|-----------|-------------|---------
 [Ookami](https://kitsu.io/groups/ookami-app) | Active | [Jigglyslime](https://kitsu.io/users/Jigglyslime) | [Yes](https://github.com/Mikunj/Ookami) (MIT) | iOS
-[Imprint](https://kitsu.io/groups/imprint) | Active | [Tempest](https://kitsu.io/users/Tempest) | No | iOS
+[Imprint](https://kitsu.io/groups/imprint) | Active | [Tempest](https://kitsu.io/users/Tempest) | No | Android
