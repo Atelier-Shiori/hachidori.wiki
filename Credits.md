@@ -8,7 +8,7 @@ Hachidori uses the following open source frameworks and classes.Note that this a
 
 * [EasyNSURLConnection](https://github.com/Atelier-Shiori/EasyNSURLConnection) - Used to create synchronous connections - This is developed by myself and is licensed under MIT License
 
-* [OniGuruma Regular Expression Framework](https://github.com/sonoisa/OgreKit) - Used for regular expressions and parsing - Licensed under modified BSD license.
+* [OniGuruma Regular Expression Framework](https://github.com/coteditor/OgreKit/) - Used for regular expressions and parsing - Licensed under modified BSD license.
 
 * [MASPreferences](https://github.com/shpakovski/MASPreferences) - Preferences UI - Licensed under the BSD License
 
@@ -18,7 +18,11 @@ Hachidori uses the following open source frameworks and classes.Note that this a
 
 * [MASShortcut](https://github.com/shpakovski/MASShortcut) - Used for Global Hotkey support - Licensed under the BSD License
 
+* [MSWeakTimer](https://github.com/mindsnacks/MSWeakTimer) - Licensed under MIT License
+
 * [Anitomy](https://github.com/erengy/anitomy) - Used to parse video filenames - Licensed under Mozilla Public License Version 2 (Source code and license included in this repo)
+
+* [Reachability](https://github.com/tonymillion/Reachability) - Detects if Hachidori can communicate to Kitsu, used for offline queuing. - Licensed under BSD License
 
 * [Sparkle](https://github.com/sparkle-project/Sparkle) - Used for automatic software updating and checking - Licensed under BSD License
 
