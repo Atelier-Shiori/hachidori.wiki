@@ -4,7 +4,7 @@ Since Kitsu no longer has a list of official applications, I decide to do it mys
 
 Name | Status | Developer | Open source | Platform
 -----|--------|-----------|-------------|---------
-[Hachidori](https://myanimelist.net/clubs.php?cid=16059) | Active | [Atelier Shiori](http://hachidori.ateliershiori.moe) | [Yes](https://github.com/Atelier-Shiori/hachidori) (BSD) | Mac
+[Hachidori](https://kitsu.io/groups/hachidori) | Active | [Atelier Shiori](http://hachidori.ateliershiori.moe) | [Yes](https://github.com/Atelier-Shiori/hachidori) (BSD) | Mac
 [Taiga](https://kitsu.io/groups/taiga) | Active | [erengy](https://kitsu.io/users/erengy) | [Yes](https://github.com/erengy/taiga) (GPLv3) | Windows
 [Trackma](https://forums.hummingbird.me/t/linux-trackma/19212) | Active | [z411](https://kitsu.io/users/z411) | [Yes](https://github.com/z411/trackma) (GPLv3) | *nix
 [HAPU](https://forums.hummingbird.me/t/mac-hapu-scrobbler-app/56) | Stalled *(since 2015-05-09)* | [inket](https://kitsu.io/users/inket) | No | Mac
