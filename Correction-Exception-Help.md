@@ -33,7 +33,7 @@ In 1.1, you can specify episode offsets and thresholds for fansub releases that 
 This option allows you to add directories you don't want Hachidori update titles for. You should use this if you are playing video files stored in folders that are not Anime related.
 
 ## Title Ignore
-![](http://hachidori.ateliershiori.moe/assets/Exceptions-3.png)
+![](http://i.imgur.com/l1v0hKp.png)
 
 This option allows you to ignore certain file names you don't want Hachidori to detect and update (useful for non Anime video files). Note that the rules allow the use of [Regular Expressions](http://en.wikipedia.org/wiki/Regular_expression) and are case insensitive. Here are the [list of regular expressions](http://www.geocities.jp/kosako3/oniguruma/doc/RE.txt) supported by the Oniguruma Regular Expressions engine used for Hachidori.
 
