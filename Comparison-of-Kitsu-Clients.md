@@ -21,7 +21,7 @@ Name | Status | Developer | Open source | Platform | Kitsu Support
 [That Li'l Hummingbird](https://forums.hummingbird.me/t/android-that-lil-hummingbird/32917) | Stalled *(since 2017-01-10)* | [ThatLilChestnut](https://kitsu.io/users/ThatLilChestnut) | [Yes](https://github.com/charlesmadere/that-lil-hummingbird) (Unlicensed) | Android | No
 ### Web Tools
 
-Name | Status | Developer | Open source | Language
------|--------|-----------|-------------|---------
-[Hibari](https://kitsu.io/groups/hibari-hummingbird-tools) | Active | [wopian](https://kitsu.io/users/wopian) | [Yes](https://github.com/Wopian/hibari) (MIT) | Vue
-[Hummingbird Anime Client](https://git.timshomepage.net/timw4mail/HummingBirdAnimeClient)| Active | [timw4mail](https://kitsu.io/users/timw4mail) | [Yes](https://git.timshomepage.net/timw4mail/HummingBirdAnimeClient/tree/develop) (MIT) | PHP
+Name | Status | Developer | Open source | Language | Kitsu Support
+-----|--------|-----------|-------------|----------|--------------
+[Hibari](https://kitsu.io/groups/hibari-hummingbird-tools) | Active | [wopian](https://kitsu.io/users/wopian) | [Yes](https://github.com/Wopian/hibari) (MIT) | Vue | Yes
+[Hummingbird Anime Client](https://git.timshomepage.net/timw4mail/HummingBirdAnimeClient)| Active | [timw4mail](https://kitsu.io/users/timw4mail) | [Yes](https://git.timshomepage.net/timw4mail/HummingBirdAnimeClient/tree/develop) (MIT) | PHP | Yes
