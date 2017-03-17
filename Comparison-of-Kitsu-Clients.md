@@ -1,4 +1,4 @@
-Since Kitsu no longer has a list of official applications, I decide to do it myself. Feel free to contribute.
+Since Kitsu no longer has a list of official applications, I decide to do it myself inspired by [this](https://github.com/erengy/taiga/wiki/Third-party-applications-for-MyAnimeList). Feel free to contribute.
 
 ### Desktop clients
 
