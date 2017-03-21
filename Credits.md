@@ -28,4 +28,6 @@ Hachidori uses the following open source frameworks and classes.Note that this a
 
 * [SSKeychain](https://github.com/soffes/sskeychain) - Used to store account information and Hummingbird API Auth token. Licensed under MIT License
 
+* [streamlinkdetect](https://github.com/Atelier-Shiori/Streamlinkdetect) - Licensed under GNU Public License version 3
+
 * Toolbar icons from [gemicon.net](http://gemicon.net)
