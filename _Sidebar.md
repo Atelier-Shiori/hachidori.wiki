@@ -7,7 +7,7 @@
 * [Advanced Options](https://github.com/chikorita157/hachidori/wiki/Advanced-Options)
 * [Correction and Exceptions Help](https://github.com/chikorita157/hachidori/wiki/Correction-Exception-Help)
 * [AppleScript Support](https://github.com/chikorita157/hachidori/wiki/About-AppleScript-Support)
-* [Credits](https://github.com/chikorita157/hachidori/wiki/Credits)
 * [Streamlink Support](https://github.com/Atelier-Shiori/hachidori/wiki/Streamlink-Support)
+* [Credits](https://github.com/chikorita157/hachidori/wiki/Credits)
 * [Code of Conduct](https://github.com/Atelier-Shiori/hachidori/wiki/Code-of-Conduct)
 * [Comparison of Kitsu Clients](https://atelier-shiori.github.io/Kitsu-Client-Comparison/)
