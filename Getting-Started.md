@@ -22,6 +22,23 @@ Players and Streaming Sites supported by Hachidori are
 
 Note that Streaming detection only works in Safari (including Webkit), Omniweb, Roccat and Google Chrome. Note that sites that require Javascript scraping will only be supported by Safari and Chrome.
 
+Below is a streaming site compatibility list.
+ |**Safari (including Webkit)**|**Chrome (including Chromium)**|**Omniweb**|**Roccat**
+:-----:|:-----:|:-----:|:-----:|:-----:
+Crunchyroll|Y|Y|Y|Y
+Daisuki|Y|Y|Y|Y
+Anilab|Y|Y|Y|Y
+Anime News Network|Y|Y|Y|Y
+Viz|Y|Y|Y|Y
+Funimation|Y|Y|Y|Y
+MyAnimeList|Y|Y|Y|Y
+Wakanim|Y|Y|Y|Y
+Netflix|Y|Y|Y|Y
+Viewster|Y *|Y|N|N
+Plex|Y|Y|Y|Y
+
+* Recent versions of Safari has Javascript execution disabled for Apple Events. You need to enable this in the "Developer" Menu. This option can be enabled in Preferences in the Advanced options
+
 # Other Things
 Once the program detects a title, you can edit the status such as watch status, rating, notes, episode number and privacy settings for that title by clicking the Edit Status button (or the icon with a piece of paper and a pencil) or clicking the Hachidori Menu Icon > Update/Correct > Update Status. Also, you can view the history of what Anime the program scrobbled in the past by clicking the stopwatch icon or "View History" toolbar icon. 
 
