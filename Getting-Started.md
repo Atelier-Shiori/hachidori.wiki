@@ -24,7 +24,7 @@ Note that Streaming detection only works in Safari (including Webkit), Omniweb, 
 
 Below is a streaming site compatibility list.
 
-**Site** :: |**Safari (including Webkit)**|**Chrome (including Chromium)**|**Omniweb**|**Roccat**
+**Site** |**Safari (including Webkit)**|**Chrome (including Chromium)**|**Omniweb**|**Roccat**
 :-----:|:-----:|:-----:|:-----:|:-----:
 Crunchyroll|Y|Y|Y|Y
 Daisuki|Y|Y|Y|Y
