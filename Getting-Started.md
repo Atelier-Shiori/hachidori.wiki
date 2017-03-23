@@ -35,10 +35,11 @@ Funimation|Y|Y|Y|Y
 MyAnimeList|Y|Y|Y|Y
 Wakanim|Y|Y|Y|Y
 Netflix|Y|Y|Y|Y
-Viewster|Y *|Y|N|N
-Plex|Y|Y|Y|Y
+Viewster|Y (1)|Y|N|N
+Plex (2)|Y|Y|Y|Y
 
-*Recent versions of Safari has Javascript execution disabled for Apple Events. You need to enable this in the "Developer" Menu. This option can be enabled in Preferences in the Advanced options
+1. Recent versions of Safari has Javascript execution disabled for Apple Events. You need to enable this in the "Developer" Menu. This option can be enabled in Preferences in the Advanced options
+2. Plex Stream detection do not support Plex agents. This is because it obscures the title and episode number. You must set the library to use Personal Media agent so the scrobbler can recognize the title properly.
 
 # Other Things
 Once the program detects a title, you can edit the status such as watch status, rating, notes, episode number and privacy settings for that title by clicking the Edit Status button (or the icon with a piece of paper and a pencil) or clicking the Hachidori Menu Icon > Update/Correct > Update Status. Also, you can view the history of what Anime the program scrobbled in the past by clicking the stopwatch icon or "View History" toolbar icon. 
