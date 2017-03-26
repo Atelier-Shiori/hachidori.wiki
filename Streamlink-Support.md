@@ -14,4 +14,14 @@ Note that there are no place to put options and you should put them in the [conf
 
 ![screenshot](http://i.imgur.com/VxjEnxp.png)
 
-If you don't have streamlink installed, a message box will appear giving you the option to view instructions to install it.
+If you don't have streamlink installed, a message box will appear giving you the option to view instructions to install it. Note, only Homebrew version of Python is supported. 
+
+If you don't have homebrew, install it by running this command
+```
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+Install Python (Homebrew version):
+```
+homebrew install python
+```
