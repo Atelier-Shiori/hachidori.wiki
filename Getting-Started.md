@@ -54,6 +54,7 @@ Also, you can share your thoughts to various social networks by clicking the "Sh
 * Monitor Rewatches - If enabled, Hachidori will automatically keep track of rewatching status (e.g. playing an earlier episode of a completed series). (1.1.5 or later)
 * Enable Search Cache - Hachidori will store the detected title with the found title id to make scrobbling faster. If you have problems with incorrect titles being updated (which is unlikely), you can always clear the search cache.
 * Enable Auto Exceptions - Read more about it on [this page](https://github.com/chikorita157/hachidori/wiki/About-Auto-Exceptions)
+* Auto Scrobble Every - Sets the interval of the auto scrobble timer.
 
 ### UI Setting (OS X 10.10 or Later)
 Modifying these settings require a relaunch.
