@@ -23,5 +23,5 @@ If you don't have homebrew, install it by running this command
 
 Install Python (Homebrew version):
 ```
-brew install python
+brew install python3
 ```
