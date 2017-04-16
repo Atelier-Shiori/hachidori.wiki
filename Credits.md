@@ -31,3 +31,7 @@ Hachidori uses the following open source frameworks and classes.Note that this a
 * [streamlinkdetect](https://github.com/Atelier-Shiori/Streamlinkdetect) - Licensed under GNU Public License version 3
 
 * Toolbar icons from [gemicon.net](http://gemicon.net)
+
+# List of Donors
+Here is a list of people who donated to this project:
+* Sanjito S.
