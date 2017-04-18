@@ -1,4 +1,4 @@
-![screenshot](http://i.imgur.com/BOajYrI.png)
+![screenshot](http://i.imgur.com/EyUi4l4.png)
 
 This plugin allows you to share what show you have scrobbled in [Textual IRC Client](https://www.codeux.com/textual/).
 
