@@ -1,4 +1,4 @@
-Hachidori is an Open Source Hummingbird.me Scrobbler for OS X.
+Hachidori is an Open Source Kitsu Scrobbler for macOS.
 
 This project is [no way associated](https://forums.hummingbird.me/t/hachidori-my-hummingbird-me-app/1775) with a vaporware Hummingbird Client under the same name.
 
