@@ -22,6 +22,6 @@ This feature allows Hachidori to also update your MyAnimeList library. Note that
 
 Logged out view - Self explanatory. Just enter your MyAnimeList credentials to save your account to the user's keychain.
 
-Logged in view+
+Logged in view
 * Enable MAL Sync - You need to enable this for MyAnimeList sync features to work.
 * Remove Account - Disables MAL Sync and removes the saved MyAnimeList account from the user's keychain.
