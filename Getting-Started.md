@@ -17,7 +17,7 @@ Hint: You can have scrobbling start automatically at launch by enabling the "Sta
 
 Players and Streaming Sites supported by Hachidori are
 * Supported Players: MPlayer (Mplayer OS X Extended, Mplayer, MplayerX, SMPlayer), IINA, mpv, Movist, VLC, VLCX, Beamer, Squire, Kodi and Quicktime Player
-* Supported Streaming Sites (No Firefox support): Crunchyroll, Daisuki, Anilab, Anime News Network, Viz, Funimation, MyAnimeList, Wakanim, Netflix, Viewster and Plex Media Server. 
+* Supported Streaming Sites (No Firefox support): Crunchyroll, Daisuki, Anilab, Anime News Network, Viz, Funimation, MyAnimeList, Wakanim, Netflix, Viewster, VRV.co, Hidive and Plex Media Server. 
 * Streamlink Supported Sites: Crunchyroll, Daisuki, Anilab, Funimation.
 
 Note that Streaming detection only works in Safari (including Webkit), Omniweb, Roccat and Google Chrome. Note that sites that require Javascript scraping will only be supported by Safari and Chrome.
@@ -37,9 +37,11 @@ Wakanim|Y|Y|Y|Y
 Netflix|Y|Y|Y|Y
 Viewster|Y (1)|Y|N|N
 Plex (2)|Y|Y|Y|Y
+VRV.co|Y|Y|Y|Y
+Hidive|Y|Y|Y|Y
 
 1. Recent versions of Safari has Javascript execution disabled for Apple Events. You need to enable this in the "Developer" Menu. This option can be enabled in Preferences in the Advanced options
-2. Plex Stream detection do not support Plex agents. This is because it obscures the title and episode number. You must set the library to use Personal Media agent so the scrobbler can recognize the title properly.
+2. Plex Stream detection do not support Plex agents. This is because it obscures the title and episode number. You must set the library to use Personal Media agent so the scrobbler can recognize the title properly. For better detection without this limitation, use [Plex Media Server detection](https://github.com/Atelier-Shiori/hachidori/wiki/Plex-Media-Server-Detection).
 
 # Other Things
 Once the program detects a title, you can edit the status such as watch status, rating, notes, episode number and privacy settings for that title by clicking the Edit Status button (or the icon with a piece of paper and a pencil) or clicking the Hachidori Menu Icon > Update/Correct > Update Status. Also, you can view the history of what Anime the program scrobbled in the past by clicking the stopwatch icon or "View History" toolbar icon. 
