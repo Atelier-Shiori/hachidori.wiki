@@ -25,3 +25,6 @@ Logged out view - Self explanatory. Just enter your MyAnimeList credentials to s
 Logged in view
 * Enable MAL Sync - You need to enable this for MyAnimeList sync features to work.
 * Remove Account - Disables MAL Sync and removes the saved MyAnimeList account from the user's keychain.
+
+# Plex Media Server (2.0b11 or later)
+Sede [this page](https://github.com/Atelier-Shiori/hachidori/wiki/Plex-Media-Server-Detection).
