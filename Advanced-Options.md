@@ -3,6 +3,8 @@ This page explains the Advanced Options, which is meant only for people who know
 # Kodi/Plex Theater JSON RPC Detection (1.1.4 or later)
 When enabled, this option allows Hachidori detect what Kodi/Plex Theater is playing. To make it function, you must have HTTP JSON RPC enabled. This is enabled by default in Plex Theater, but not in Kodi. You can enable it by following [these steps](http://kodi.wiki/view/Webserver#Enabling_the_webserver).
 
+This option is no longer recommended for Plex users as Plex Media Server detection has been added. See [this page](https://github.com/Atelier-Shiori/hachidori/wiki/Plex-Media-Server-Detection) for more details.
+
 Note: Do not enable Basic Auth as it won't work with Hachidori. 
 
 Limitations: The title, season and episode name needs to be shown in the label. This is because Hachidori will use that information for Anitomy to parse the title, episode and season.
