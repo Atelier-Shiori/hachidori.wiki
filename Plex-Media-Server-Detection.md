@@ -5,7 +5,7 @@ You must login with your Plex account before you can detect from Plex Media Serv
 ![](http://i.imgur.com/h9hBOnk.png)
 
 Here are the settings:
-Host: This is the IP address or host name to your Plex server. To detect outside your network, you need to retrieve the server's public IP address and if necessary, use port forwarding.
-Port: The port number for Plex Media Server. You shouldn't change this unless your server is running off a different port. 
-Client ID: The unique identifier used for Plex web API.
+* Host: This is the IP address or host name to your Plex server. To detect outside your network, you need to retrieve the server's public IP address and if necessary, use port forwarding.
+* Port: The port number for Plex Media Server. You shouldn't change this unless your server is running off a different port. 
+* Client ID: The unique identifier used for Plex web API.
 
