@@ -16,7 +16,7 @@ To work, you need to set the following:
 
 # MyAnimeList Sync (1.1.8b1 or later)
 
-This feature allows Hachidori to also update your MyAnimeList library. Note that you cannot use your MAL account alone and you need to have a valid Hummingbird.me account. If you want to update your MyAnimeList only, use [MAL Updater OS X](http://malupdaterosx.ateliershiori.moe).
+This feature allows Hachidori to also update your MyAnimeList library. Note that you cannot use your MAL account alone and you need to have a valid Kitsu account. If you want to update your MyAnimeList only, use [MAL Updater OS X](http://malupdaterosx.ateliershiori.moe).
 
 * API URL - (Advanced Users) the URL to an Atarashii-api endpoint
 * Reset API URL - Resets the API URL to its defaults
