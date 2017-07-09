@@ -27,4 +27,4 @@ Logged in view
 * Remove Account - Disables MAL Sync and removes the saved MyAnimeList account from the user's keychain.
 
 # Plex Media Server (2.0b11 or later)
-Sede [this page](https://github.com/Atelier-Shiori/hachidori/wiki/Plex-Media-Server-Detection).
+See [this page](https://github.com/Atelier-Shiori/hachidori/wiki/Plex-Media-Server-Detection).
