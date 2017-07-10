@@ -9,3 +9,5 @@ Here are the settings:
 * Port: The port number for Plex Media Server. You shouldn't change this unless your server is running off a different port. 
 * Client ID: The unique identifier used for Plex web API.
 
+# Not detecting anything?
+Hachidori will only detect sessions where the video is playing. Since a user can have multiple sessions, it will only take the one that is currently playing a video file.
