@@ -17,17 +17,20 @@ Hint: You can have scrobbling start automatically at launch by enabling the "Sta
 
 Players and Streaming Sites supported by Hachidori are
 * Supported Players: MPlayer (Mplayer OS X Extended, Mplayer, MplayerX, SMPlayer), IINA, mpv, Movist, VLC, VLCX, Beamer, Squire, Kodi and Quicktime Player
-* Supported Streaming Sites (No Firefox support): Crunchyroll, Daisuki, Anilab, Anime News Network, Viz, Funimation, MyAnimeList, Wakanim, Netflix, Viewster, VRV.co, Hidive and Plex Media Server. 
-* Streamlink Supported Sites: Crunchyroll, Daisuki, Anilab, Funimation.
+* Supported Streaming Sites (No Firefox support): Crunchyroll,  Anilab, Anime News Network, Amazon Prime Video, Viz, Funimation, MyAnimeList, Wakanim, Netflix, Viewster, VRV.co, Hidive and Plex Media Server. 
+* Streamlink Supported Sites: Crunchyroll, Anilab, Funimation.
 
 Note that Streaming detection only works in Safari (including Webkit), Omniweb, Roccat and Google Chrome. Note that sites that require Javascript scraping will only be supported by Safari and Chrome.
+
+Note, for Amazon Prime Video or Viewster detection under macOS Sierra or later, you need to enable "Allow JavaScript from Apple Events." You can enable this by going to Preferences > Advanced and enable the "Show Develop menu in Menu Bar" option. The option should appear as shown below.
+
+![](https://i.imgur.com/dGyN9lq.png)
 
 Below is a streaming site compatibility list.
 
 **Site** |**Safari (including Webkit)**|**Chrome (including Chromium)**|**Omniweb**|**Roccat**
 :-----:|:-----:|:-----:|:-----:|:-----:
 Crunchyroll|Y|Y|Y|Y
-Daisuki|Y|Y|Y|Y
 Anilab|Y|Y|Y|Y
 Anime News Network|Y|Y|Y|Y
 Viz|Y|Y|Y|Y
@@ -39,9 +42,10 @@ Viewster|Y (1)|Y|N|N
 Plex (2)|Y|Y|Y|Y
 VRV.co|Y|Y|Y|Y
 Hidive|Y|Y|Y|Y
-
+Amazon (3)|Y (1)|Y|N|N
 1. Recent versions of Safari has Javascript execution disabled for Apple Events. You need to enable this in the "Developer" Menu. This option can be enabled in Preferences in the Advanced options
-2. Plex Stream detection do not support Plex agents. This is because it obscures the title and episode number. You must set the library to use Personal Media agent so the scrobbler can recognize the title properly. For better detection without this limitation, use [Plex Media Server detection](https://github.com/Atelier-Shiori/hachidori/wiki/Plex-Media-Server-Detection).
+2. Plex Stream detection do not support Plex agents. This is because it obscures the title and episode number. You must set the library to use Personal Media agent so the scrobbler can recognize the title properly.
+3. HTML5 player is only supported for detection. Silverlight player is not supported. The HTML5 Amazon player in Safari will only work on 2012 or later models or on some 2011 models with macOS 10.12.1 Sierra and the latest version of Safari. If you have a Mac earlier than 2012, use Google Chrome instead.
 
 # Other Things
 Once the program detects a title, you can edit the status such as watch status, rating, notes, episode number and privacy settings for that title by clicking the Edit Status button (or the icon with a piece of paper and a pencil) or clicking the Hachidori Menu Icon > Update/Correct > Update Status. Also, you can view the history of what Anime the program scrobbled in the past by clicking the stopwatch icon or "View History" toolbar icon. 
