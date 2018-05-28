@@ -7,7 +7,6 @@
 * [Advanced Options](https://github.com/chikorita157/hachidori/wiki/Advanced-Options)
 * [Correction and Exceptions Help](https://github.com/chikorita157/hachidori/wiki/Correction-Exception-Help)
 * [AppleScript Support](https://github.com/chikorita157/hachidori/wiki/About-AppleScript-Support)
-* [Streamlink Support](https://github.com/Atelier-Shiori/hachidori/wiki/Streamlink-Support)
 * [Plex Media Server Detection](https://github.com/Atelier-Shiori/hachidori/wiki/Plex-Media-Server-Detection)
 * [Textual Plugin](https://github.com/Atelier-Shiori/hachidori/wiki/Textual-Plugin)
 * [Credits](https://github.com/chikorita157/hachidori/wiki/Credits)
