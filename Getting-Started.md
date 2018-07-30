@@ -3,12 +3,17 @@ You have downloaded Hachidori and you don't know what to do. Here are some simpl
 Need help, have a feature request or encounter a bug? File it in the [issues tab](https://github.com/Atelier-Shiori/hachidori/issues).
 
 # 1. Set your User name and Password
-You should see a dialog message box stating that you need to login. To login for the first time, click Yes to show the Preferences window. It will take you to the Login pane for you to login. If you happen to dismiss the message box, click the Hummingbird icon on the Menu bar, Click Preferences and then click Login. Then type your Hachidori Username and Password and then click Login.
+You should see a dialog message box stating that you need to login. To login for the first time, click Yes to show the Preferences window. It will take you to the Login pane for you to login. If you happen to dismiss the message box, click the Hummingbird icon on the Menu bar, Click Preferences and then click Login. Select which service to login to. For Kitsu, type your Kitsu profile name or email and Password and then click Login.
+
+For AniList, click the Authorize button and log into AniList. Then, click allow to allow the application on your AniList account.
+
 ![](http://i.imgur.com/bXoqVQE.png)
 
-Note: As of 2.0, Hachidori has transitioned to OAuth2 with Kitsu. You only need to login with your username and password. The token will be generated and automatically refresh when expired. Beta 3 will require reauthentication since we changed libraries that handles OAuth.
+# 2. Select a Service
+Hachidori supports multiple services and it will show the current service on the menu. To use a different list service, go to the Service menu and select which service to use.
 
-# 2. Start the Scrobbler or Perform a Manual Update
+
+# 3. Start the Scrobbler or Perform a Manual Update
 To do this, click on the Hummingbird Icon icon and then click "Start Scrobbling." The program will start checking for playing files every 5 minutes and if a video file is playing, it will do its magic. Once it detects a file playing, if the same video file is playing or an earlier episode, it will not update the list. Otherwise, it will automatically update the list based on what media file or stream you are playing.
 
 If you want to just update your list now while watching a show, just click the "Update Now" menu option or using the recorded hotkey for on-demand Scrobbling.
@@ -22,6 +27,8 @@ Players and Streaming Sites supported by Hachidori are
 
 Note that Streaming detection only works in Safari (including Webkit), Omniweb, Roccat and Google Chrome. Note that sites that require Javascript scraping will only be supported by Safari and Chrome.
 
+**macOS Mojave Users:** On macOS 10.14, macOS will prompt you about Hachidori wanting to use Automation in <application name>. Application name can be your web browser or video player. Choose Allow so Hachidori can properly detect media. If you deny it, media will not be detected.
+
 Note, for Amazon Prime Video or Viewster detection under macOS Sierra or later, you need to enable "Allow JavaScript from Apple Events." You can enable this by going to Preferences > Advanced and enable the "Show Develop menu in Menu Bar" option. The option should appear as shown below.
 
 ![](https://i.imgur.com/dGyN9lq.png)
@@ -33,6 +40,7 @@ Below is a streaming site compatibility list.
 Crunchyroll|Y|Y|Y|Y
 Anilab|Y|Y|Y|Y
 Anime News Network|Y|Y|Y|Y
+Asiancrush|Y|Y|Y|Y
 Viz|Y|Y|Y|Y
 Funimation|Y|Y|Y|Y
 MyAnimeList|Y|Y|Y|Y
@@ -64,7 +72,7 @@ Also, you can share your thoughts to various social networks by clicking the "Sh
 * Enable Auto Exceptions - Read more about it on [this page](https://github.com/chikorita157/hachidori/wiki/About-Auto-Exceptions)
 * Auto Scrobble Every - Sets the interval of the auto scrobble timer.
 
-### UI Setting (OS X 10.10 or Later)
+### UI Settings
 Modifying these settings require a relaunch.
 
 * Disable Yosemite Style Title Bar - This will revert the title bar back to the style in OS X 10.9 and earlier.
