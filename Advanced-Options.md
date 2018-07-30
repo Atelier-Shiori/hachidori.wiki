@@ -14,19 +14,5 @@ To work, you need to set the following:
 * Port: The port address that Kodi/Plex Theater is running the API from. For Plex, the default port is 3005 and on Kodi, port 80. For Kodi, you can set it to whatever you have it set on your computer.
 * Use File Name Detection - Uses the filename of the playing media instead of the label. This is required if you are using a Plex Agent with your Plex Media Server. However, this option is not compatible with uPnP/DLNA and media files being transcoded..
 
-# MyAnimeList Sync (1.1.8b1 or later)
-
-This feature allows Hachidori to also update your MyAnimeList library. Note that you cannot use your MAL account alone and you need to have a valid Kitsu account. If you want to update your MyAnimeList only, use [MAL Updater OS X](http://malupdaterosx.ateliershiori.moe).
-
-* API URL - (Advanced Users) the URL to an Atarashii-api endpoint
-* Reset API URL - Resets the API URL to its defaults
-* Test API - Tests the Atarashii-api endpoint.
-
-Logged out view - Self explanatory. Just enter your MyAnimeList credentials to save your account to the user's keychain.
-
-Logged in view
-* Enable MAL Sync - You need to enable this for MyAnimeList sync features to work.
-* Remove Account - Disables MAL Sync and removes the saved MyAnimeList account from the user's keychain.
-
 # Plex Media Server (2.0b11 or later)
 See [this page](https://github.com/Atelier-Shiori/hachidori/wiki/Plex-Media-Server-Detection).
