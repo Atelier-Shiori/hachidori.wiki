@@ -31,6 +31,8 @@ Note that Streaming detection only works in Safari (including Webkit), Omniweb, 
 
 Note, for Amazon Prime Video or Viewster detection under macOS Sierra or later, you need to enable "Allow JavaScript from Apple Events." You can enable this by going to Preferences > Advanced and enable the "Show Develop menu in Menu Bar" option. The option should appear as shown below.
 
+For Google Chrome users go to View > Developer and enable "Allow Javascript from Apple Events."
+
 ![](https://i.imgur.com/dGyN9lq.png)
 
 Below is a streaming site compatibility list.
@@ -53,7 +55,7 @@ Hidive|Y|Y|Y|Y
 Amazon (3)|Y (1)|Y|N|N
 Yahoo View|Y|Y|Y|Y
 
-1. Recent versions of Safari has Javascript execution disabled for Apple Events. You need to enable this in the "Developer" Menu. This option can be enabled in Preferences in the Advanced options
+1. Recent versions of Safari has Javascript execution disabled for Apple Events. You need to enable this in the "Developer" Menu. This option can be enabled in Preferences in the Advanced options The same applies to the latest versions Google Chrome. To fix this, go to View > Developer and enable "Allow Javascript from Apple Events"
 2. Plex Stream detection do not support Plex agents. This is because it obscures the title and episode number. You must set the library to use Personal Media agent so the scrobbler can recognize the title properly. If you still want to use a Plex Agent with the web client, enable Plex Media Server detection.
 3. HTML5 player is only supported for detection. Silverlight player is not supported. The HTML5 Amazon player in Safari will only work on 2012 or later models or on some 2011 models with macOS 10.12.1 Sierra and the latest version of Safari. If you have a Mac earlier than 2012, use Google Chrome instead.
 
