@@ -45,6 +45,7 @@ Below is a streaming site compatibility list.
 :-----:|:-----:|:-----:|:-----:|:-----:
 Crunchyroll|Y|Y|Y|Y
 Anilab|Y|Y|Y|Y
+Anime Digital Network|Y|Y|Y|Y
 Anime News Network|Y|Y|Y|Y
 Asiancrush|Y|Y|Y|Y
 Viz|Y|Y|Y|Y
