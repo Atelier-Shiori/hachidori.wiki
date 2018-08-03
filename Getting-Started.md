@@ -33,7 +33,11 @@ Note, for Amazon Prime Video or Viewster detection under macOS Sierra or later, 
 
 For Google Chrome users go to View > Developer and enable "Allow Javascript from Apple Events."
 
+## Safari
 ![](https://i.imgur.com/dGyN9lq.png)
+
+## Chrome
+![](https://i.imgur.com/H7AnbLY.png)
 
 Below is a streaming site compatibility list.
 
