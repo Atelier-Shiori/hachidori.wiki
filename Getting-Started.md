@@ -22,7 +22,7 @@ Hint: You can have scrobbling start automatically at launch by enabling the "Sta
 
 Players and Streaming Sites supported by Hachidori are
 * Supported Players: MPlayer (Mplayer OS X Extended, Mplayer, MplayerX, SMPlayer), IINA, mpv, Movist, VLC, VLCX, Beamer, Squire, Kodi and Quicktime Player
-* Supported Streaming Sites (No Firefox support): Crunchyroll,  Anilab, Anime News Network, Amazon Prime Video, Viz, Funimation, MyAnimeList, Wakanim, Netflix, Viewster, VRV.co, Hidive and Plex Media Server. 
+* Supported Streaming Sites (No Firefox support): Crunchyroll, Adult Swim, Amazon Prime Video, Anilab, Anime Digital Network, Anime News Network, AsianCrush, Funimation, Hidive, MyAnimeList,  Netflix, Tubitv, Viewster, Viz, VRV.co, Wakanim, Yahoo View, and Plex Media Server. 
 * Streamlink Supported Sites: Crunchyroll, Anilab, Funimation.
 
 Note that Streaming detection only works in Safari (including Webkit), Omniweb, Roccat and Google Chrome. Note that sites that require Javascript scraping will only be supported by Safari and Chrome.
