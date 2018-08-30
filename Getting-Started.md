@@ -53,12 +53,14 @@ Funimation|Y|Y|Y|Y
 MyAnimeList|Y|Y|Y|Y
 Wakanim|Y|Y|Y|Y
 Netflix|Y|Y|Y|Y
-Viewster|Y (1)|Y|N|N
+Viewster (1)|Y|Y|N|N
 Plex (2)|Y|Y|Y|Y
 VRV.co|Y|Y|Y|Y
 Hidive|Y|Y|Y|Y
-Amazon (3)|Y (1)|Y|N|N
+Amazon (1)(3)|Y (1)|Y|N|N
 Yahoo View|Y|Y|Y|Y
+Sony Crackle|Y|Y|Y|Y
+Adult Swim (1)|Y|Y|N|N
 
 1. Recent versions of Safari has Javascript execution disabled for Apple Events. You need to enable this in the "Developer" Menu. This option can be enabled in Preferences in the Advanced options The same applies to the latest versions Google Chrome. To fix this, go to View > Developer and enable "Allow Javascript from Apple Events"
 2. Plex Stream detection do not support Plex agents. This is because it obscures the title and episode number. You must set the library to use Personal Media agent so the scrobbler can recognize the title properly. If you still want to use a Plex Agent with the web client, enable Plex Media Server detection.
