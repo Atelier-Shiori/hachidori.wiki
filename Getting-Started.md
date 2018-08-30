@@ -57,7 +57,7 @@ Viewster (1)|Y|Y|N|N
 Plex (2)|Y|Y|Y|Y
 VRV.co|Y|Y|Y|Y
 Hidive|Y|Y|Y|Y
-Amazon (1)(3)|Y (1)|Y|N|N
+Amazon (1)(3)|Y|Y|N|N
 Yahoo View|Y|Y|Y|Y
 Sony Crackle|Y|Y|Y|Y
 Adult Swim (1)|Y|Y|N|N
