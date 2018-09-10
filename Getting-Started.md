@@ -7,8 +7,6 @@ You should see a dialog message box stating that you need to login. To login for
 
 For AniList, click the Authorize button and log into AniList. Then, click allow to allow the application on your AniList account.
 
-![](http://i.imgur.com/bXoqVQE.png)
-
 # 2. Select a Service
 Hachidori supports multiple services and it will show the current service on the menu. To use a different list service, go to the Service menu and select which service to use.
 
