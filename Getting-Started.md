@@ -68,7 +68,6 @@ Once the program detects a title, you can edit the status such as watch status, 
 Also, you can share your thoughts to various social networks by clicking the "Share" button or clicking on one of the social network options on the Hachidori Menu under the Share submenu.
 
 ## Other Preferences Options
-![](http://hachidori.ateliershiori.moe/assets/General.png)
 * Start Hachidori at startup - When you start your computer, Hachidori will automatically launch
 * Confirm newly scrobbled titles or Confirm before updating title - This allows you to confirm the update before applying them to the library. You can confirm updates by clicking the notification, clicking the "Confirm Update" from the Hachidori menu or using a recorded Hotkey for it.
 * Set Newly Scrobbled Titles to Private - This will apply the private privacy setting by default. Privacy settings can be updated with Edit Status feature.
