@@ -1,7 +1,5 @@
 You have downloaded Hachidori and you don't know what to do. Here are some simple steps to get it working.
 
-Need help, have a feature request or encounter a bug? File it in the [issues tab](https://github.com/Atelier-Shiori/hachidori/issues).
-
 # 1. Set your User name and Password
 You should see a dialog message box stating that you need to login. To login for the first time, click Yes to show the Preferences window. It will take you to the Login pane for you to login. If you happen to dismiss the message box, click the Hummingbird icon on the Menu bar, Click Preferences and then click Login. Select which service to login to. For Kitsu, type your Kitsu profile name or email and Password and then click Login.
 
@@ -76,7 +74,7 @@ Also, you can share your thoughts to various social networks by clicking the "Sh
 * Set Newly Scrobbled Titles to Private - This will apply the private privacy setting by default. Privacy settings can be updated with Edit Status feature.
 * Monitor Rewatches - If enabled, Hachidori will automatically keep track of rewatching status (e.g. playing an earlier episode of a completed series). (1.1.5 or later)
 * Enable Search Cache - Hachidori will store the detected title with the found title id to make scrobbling faster. If you have problems with incorrect titles being updated (which is unlikely), you can always clear the search cache.
-* Enable Auto Exceptions - Read more about it on [this page](https://github.com/chikorita157/hachidori/wiki/About-Auto-Exceptions)
+* Enable Auto Title Correction/Enable Anime Relations - Read more about it on [this page](https://github.com/chikorita157/hachidori/wiki/About-Auto-Exceptions)
 * Auto Scrobble Every - Sets the interval of the auto scrobble timer.
 
 ### UI Settings
@@ -86,11 +84,7 @@ Modifying these settings require a relaunch.
 
 * Disable Vibrancy - By default, vibrance effect is enabled, but you can disable it by enabling this option.'
 
-## Login
-* Reauthorize - This is usually not needed since Hachidori will automatically refresh the access token. If you need to, it's always here.
-
 ## Hotkeys
-![](http://hachidori.ateliershiori.moe/assets/Hotkeys.png)
 
 This preference pane allows you to customize global hotkeys for the following functions: Confirm Update, Scrobble Now, Show Status Window, Toggle Automatic Scrobbling. Key combinations with Shift+CMD+(Whatever key) (e.g. Shift+CMD+U) is recommended.
 
