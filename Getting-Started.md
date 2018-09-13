@@ -23,17 +23,25 @@ Players and Streaming Sites supported by Hachidori are
 
 Note that Streaming detection only works in Safari (including Webkit), Omniweb, Roccat and Google Chrome. Note that sites that require Javascript scraping will only be supported by Safari and Chrome.
 
-**macOS Mojave Users:** On macOS 10.14, macOS will prompt you about Hachidori wanting to use Automation in <application name>. Application name can be your web browser or video player. Choose Allow so Hachidori can properly detect media. If you deny it, media will not be detected.
+**macOS 10.14 or later:** On macOS 10.14 or later, macOS will prompt you about Hachidori wanting to use Automation as seen in a screenshot below. Application name can be your web browser or video player. Choose Allow so Hachidori can properly detect media. If you deny it, media will not be detected. It is recommended to do a manual scrobble on all the browsers or media players that you use before enabling Auto Scrobble.
+
+![](https://i.imgur.com/d6a4IjL.png)
+
+These are the players/Browsers that require Apple Script: NicePlayer, VLC, Safari, Chrome, Roccat, Omniweb.
+
+If you messed up or forgot about the prompt, you can enable the applications used for detection under the Security & Privacy settings under Privacy. Select Automation and check any applications under Hachidori as seen below.
+
+![](https://i.imgur.com/mUcZzRJ.png)
 
 Note, for Amazon Prime Video or Viewster detection under macOS Sierra or later, you need to enable "Allow JavaScript from Apple Events." You can enable this by going to Preferences > Advanced and enable the "Show Develop menu in Menu Bar" option. The option should appear as shown below.
 
 For Google Chrome users go to View > Developer and enable "Allow Javascript from Apple Events."
 
 ## Safari
-![](https://i.imgur.com/dGyN9lq.png)
+![](https://i.imgur.com/KeHJBfQ.jpg)
 
 ## Chrome
-![](https://i.imgur.com/H7AnbLY.png)
+![](https://i.imgur.com/VOiEtLG.jpg)
 
 Below is a streaming site compatibility list.
 
