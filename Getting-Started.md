@@ -17,7 +17,7 @@ If you want to just update your list now while watching a show, just click the "
 Hint: You can have scrobbling start automatically at launch by enabling the "Start Scrobbling at Startup" option in General Preferences.
 
 Players and Streaming Sites supported by Hachidori are
-* Supported Players: MPlayer (Mplayer OS X Extended, Mplayer, MplayerX, SMPlayer), IINA, mpv, Movist, VLC, VLCX, Beamer, Squire, Kodi and Quicktime Player
+* Supported Players: MPlayer (Mplayer OS X Extended, Mplayer, MplayerX, SMPlayer), IINA, mpv, Movist, VLC, VLCX, Beamer, Squire, Elmedia Player/Video Player, Kodi and Quicktime Player
 * Supported Streaming Sites (No Firefox support): Crunchyroll, Adult Swim, Amazon Prime Video, Anilab, Anime Digital Network, Anime News Network, AsianCrush, Funimation, Hidive, MyAnimeList,  Netflix, Tubitv, Viewster, Viz, VRV.co, Wakanim, Yahoo View, and Plex Media Server. 
 * Streamlink Supported Sites: Crunchyroll, Anilab, Funimation.
 
