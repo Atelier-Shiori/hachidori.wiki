@@ -1,5 +1,7 @@
 MultiScrobble feature allows you to scrobble to multiple services at the same time without having to switch services and doing another Scrobble on that service. 
 
+To use this feature, you need Hachidori 3.1 or later.
+
 **You must register a donor license to unlock this feature. On Open Source versions, the server used for title mappings lookup will default to http://localhost:50420/**
 
 # Settings:
