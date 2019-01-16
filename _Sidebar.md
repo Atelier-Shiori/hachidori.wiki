@@ -5,6 +5,7 @@
 * [Changelog](https://malupdaterosx.moe/hachidori/changelog/)
 * [About Auto Correction and Anime Relations](https://github.com/Atelier-Shiori/hachidori/wiki/About-Auto-Correction-and-Anime-Relations)
 * [Advanced Options](https://github.com/chikorita157/hachidori/wiki/Advanced-Options)
+* [MultiScrobble](https://github.com/Atelier-Shiori/hachidori/wiki/MultiScrobble)
 * [Correction and Exceptions Help](https://github.com/chikorita157/hachidori/wiki/Correction-Exception-Help)
 * [AppleScript Support](https://github.com/chikorita157/hachidori/wiki/About-AppleScript-Support)
 * [Plex Media Server Detection](https://github.com/Atelier-Shiori/hachidori/wiki/Plex-Media-Server-Detection)
