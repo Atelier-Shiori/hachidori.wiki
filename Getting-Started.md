@@ -85,7 +85,7 @@ Also, you can share your thoughts to various social networks by clicking the "Sh
 * Auto Scrobble Every - Sets the interval of the auto scrobble timer.
 
 ### Privacy
-* Send Crash Data and Statistics - This option allows you to enable Crash Data and Statistics collection. If you don't want this data to be sent, simply uncheck this. The data collected does not send any personally identifiable data, only the media information and success/failure. Note that you cannot disable analytics unless you are an active patron or donated. The Privacy Policy for analytics can be seen [here](https://malupdaterosx.moe/hachidori/privacy-policy/).
+* Send Crash Data and Statistics - This option allows you to enable/disable Crash Data and Statistics collection. If you don't want this data to be sent, simply uncheck this. The data collected does not send any personally identifiable data, only the media information and success/failure. Note that you cannot disable analytics unless you are an active patron or donated. The Privacy Policy for analytics can be seen [here](https://malupdaterosx.moe/hachidori/privacy-policy/).
 
 ### UI Settings
 Modifying these settings require a relaunch.
