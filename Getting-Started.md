@@ -21,7 +21,7 @@ Players and Streaming Sites supported by Hachidori are
 * Supported Streaming Sites (No Firefox support): Crunchyroll, Adult Swim, Amazon Prime Video, Anilab, Anime Digital Network, Anime News Network, AsianCrush, Funimation, Hidive, MyAnimeList,  Netflix, Tubitv, Viewster, Viz, VRV.co, Wakanim, Yahoo View, and Plex Media Server. 
 * Streamlink Supported Sites: Crunchyroll, Anilab, Funimation.
 
-Note that Streaming detection only works in Safari (including Webkit), Omniweb, Roccat and Google Chrome. Note that sites that require Javascript scraping will only be supported by Safari and Chrome.
+Note that Streaming detection only works in Safari (including Webkit), Omniweb, Roccat, Edge and Google Chrome. Note that sites that require Javascript scraping will only be supported by Safari, Edge, and Chrome.
 
 **macOS 10.14 or later:** On macOS 10.14 or later, macOS will prompt you about Hachidori wanting to use Automation as seen in a screenshot below. Application name can be your web browser or video player. Choose OK to approve so Hachidori can properly detect media. If you deny it, media will not be detected. It is recommended for you to do a manual scrobble on all the browsers or media players that you use before enabling Auto Scrobble.
 
@@ -35,17 +35,17 @@ If you messed up or forgot about the prompt, you can enable the applications use
 
 Note, for Amazon Prime Video or Viewster detection under macOS Sierra or later, you need to enable "Allow JavaScript from Apple Events." You can enable this by going to Preferences > Advanced and enable the "Show Develop menu in Menu Bar" option. The option should appear as shown below.
 
-For Google Chrome users go to View > Developer and enable "Allow Javascript from Apple Events."
+For Google Chrome and Microsoft Edge users go to View > Developer and enable "Allow Javascript from Apple Events."
 
 ## Safari
 ![](https://i.imgur.com/KeHJBfQ.jpg)
 
-## Chrome
+## Chrome/Edge
 ![](https://i.imgur.com/VOiEtLG.jpg)
 
 Below is a streaming site compatibility list.
 
-**Site** |**Safari (including Webkit)**|**Chrome (including Chromium)**|**Omniweb**|**Roccat**
+**Site** |**Safari (including Webkit)**|**Chrome (including Chromium and Edge)**|**Omniweb**|**Roccat**
 :-----:|:-----:|:-----:|:-----:|:-----:
 Crunchyroll|Y|Y|Y|Y
 Anilab|Y|Y|Y|Y
@@ -66,9 +66,9 @@ Yahoo View|Y|Y|Y|Y
 Sony Crackle|Y|Y|Y|Y
 Adult Swim (1)|Y|Y|N|N
 
-1. Recent versions of Safari has Javascript execution disabled for Apple Events. You need to enable this in the "Developer" Menu. This option can be enabled in Preferences in the Advanced options The same applies to the latest versions Google Chrome. To fix this, go to View > Developer and enable "Allow Javascript from Apple Events"
+1. Recent versions of Safari has Javascript execution disabled for Apple Events. You need to enable this in the "Developer" Menu. This option can be enabled in Preferences in the Advanced options The same applies to the latest versions Google Chrome and Microsoft Edge. To fix this, go to View > Developer and enable "Allow Javascript from Apple Events"
 2. Plex Stream detection do not support Plex agents. This is because it obscures the title and episode number. You must set the library to use Personal Media agent so the scrobbler can recognize the title properly. If you still want to use a Plex Agent with the web client, enable Plex Media Server detection.
-3. HTML5 player is only supported for detection. Silverlight player is not supported. The HTML5 Amazon player in Safari will only work on 2012 or later models or on some 2011 models with macOS 10.12.1 Sierra and the latest version of Safari. If you have a Mac earlier than 2012, use Google Chrome instead.
+3. HTML5 player is only supported for detection. Silverlight player is not supported. The HTML5 Amazon player in Safari will only work on 2012 or later models or on some 2011 models with macOS 10.12.1 Sierra and the latest version of Safari. If you have a Mac earlier than 2012, use Google Chrome or Microsoft Edge instead.
 
 # Other Things
 Once the program detects a title, you can edit the status such as watch status, rating, notes, episode number and privacy settings for that title by clicking the Edit Status button (or the icon with a piece of paper and a pencil) or clicking the Hachidori Menu Icon > Update/Correct > Update Status. Also, you can view the history of what Anime the program scrobbled in the past by clicking the stopwatch icon or "View History" toolbar icon. 
