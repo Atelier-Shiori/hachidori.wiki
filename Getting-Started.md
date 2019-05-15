@@ -27,7 +27,7 @@ Note that Streaming detection only works in Safari (including Webkit), Omniweb, 
 
 ![](https://i.imgur.com/d6a4IjL.png)
 
-These are the players/Browsers that require Apple Script: NicePlayer, VLC, Safari, Chrome, Roccat, Omniweb.
+These are the players/Browsers that require Apple Script: NicePlayer, VLC, Safari, Chrome, Roccat, Omniweb, Microsoft Edge.
 
 If you messed up or forgot about the prompt, you can enable the applications used for detection under the Security & Privacy settings under Privacy. Select Automation and check any applications under Hachidori as seen below.
 
