@@ -1,18 +1,12 @@
-Hachidori uses the following open source frameworks and classes.Note that this applications license do not apply to these classes/libraries/frameworks
+Hachidori uses the following open source frameworks and classes. Note that this applications license do not apply to these classes/libraries/frameworks
 
-* [Atarashii API](https://bitbucket.org/ratan12/atarashii-api) - Not included, but Hachidori uses this unofficial MAL API to make update MAL Syncing functionality possible. Licensed under Apache Public License 2.0
-
-* [detectstream](https://github.com/chikorita157/detectstream) - Used for legal stream detection -This is developed by myself and is licensed under GNU Public License version 3
+* [detectstream](https://github.com/chikorita157/detectstream) - Used for legal stream detection -This is developed by myself and is licensed under MIT License
 
 * [AFNetworking](https://github.com/AFNetworking/AFNetworking) and [AFOAuth2Manager](https://github.com/AFNetworking/AFOAuth2Manager)- Used to perform oAuth2 Authentication and HTTP requests that do not require synchronous connections - Licensed under MIT License
 
 * [DetectionKit](https://github.com/Atelier-Shiori/DetectionKit) - Used for media detection and title recognition - Licensed under BSD License
 
-* [EasyNSURLConnection](https://github.com/Atelier-Shiori/EasyNSURLConnection) - Used to create synchronous connections - This is developed by myself and is licensed under MIT License
-
-* [OniGuruma Regular Expression Framework](https://github.com/coteditor/OgreKit/) - Used for regular expressions and parsing - Licensed under modified BSD license. (versions 2.3.2 or earlier)
-
-* [CocoaOniguruma](http://limechat.net/cocoaoniguruma/) - Used for regular expressions and parsing - Licensed under BSD License. (Versions 2.3.3 or later)
+* [CocoaOniguruma](http://limechat.net/cocoaoniguruma/) - Used for regular expressions and parsing - Licensed under BSD License.
 
 * [MASPreferences](https://github.com/shpakovski/MASPreferences) - Preferences UI - Licensed under the BSD License
 
@@ -30,8 +24,6 @@ Hachidori uses the following open source frameworks and classes.Note that this a
 
 * [Sparkle](https://github.com/sparkle-project/Sparkle) - Used for automatic software updating and checking - Licensed under BSD License
 
-* [SSKeychain](https://github.com/soffes/sskeychain) - Used to store account information and Hummingbird API Auth token. Licensed under MIT License
-
-* [streamlinkdetect](https://github.com/Atelier-Shiori/Streamlinkdetect) - Licensed under GNU Public License version 3
+* [SAMKeychain](https://github.com/soffes/sskeychain) - Used to store account information and Hummingbird API Auth token. Licensed under MIT License
 
 * Toolbar icons from [gemicon.net](http://gemicon.net)
