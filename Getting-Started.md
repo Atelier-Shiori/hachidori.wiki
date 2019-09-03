@@ -1,9 +1,11 @@
 You have downloaded Hachidori and you don't know what to do. Here are some simple steps to get it working.
 
+Note: References for MyAnimeList only applies to Hachidori 3.2 Alpha 4 or later, which is not available yet.
+
 # 1. Set your User name and Password
 You should see a dialog message box stating that you need to login. To login for the first time, click Yes to show the Preferences window. It will take you to the Login pane for you to login. If you happen to dismiss the message box, click the Hummingbird icon on the Menu bar, Click Preferences and then click Login. Select which service to login to. For Kitsu, type your Kitsu profile name or email and Password and then click Login.
 
-For AniList, click the Authorize button and log into AniList. Then, click allow to allow the application on your AniList account.
+For AniList and MyAnimeList, click the Authorize button and log into AniList or MyAnimeList. Then, click allow to allow the application on your AniList or MyAnimeList account.
 
 # 2. Select a Service
 Hachidori supports multiple services and it will show the current service on the menu. To use a different list service, go to the Service menu and select which service to use.
